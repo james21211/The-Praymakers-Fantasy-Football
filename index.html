@@ -310,6 +310,56 @@ table.odds td.h.hi{color:#fff}
 @media(max-width:640px){.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}}
 .footer{max-width:1240px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:var(--mute)}
 @media(max-width:600px){.hm{display:none}.mo{display:inline}td .tm .nmx{max-width:132px}td{padding:8px 5px}.bar{display:none}.mast .classic{display:none}.logo span,.mast label{display:none}.logo b{font-size:20px}.mast select{flex:1;min-width:0}.mast-in{gap:8px 10px}.mast .classic{padding:8px}.page{padding:14px 12px 50px}.mast-in{padding:10px 12px}.ph h1{font-size:28px}.mb{padding:12px}.mh{padding:10px 12px 8px}}
+
+/* path to the playoffs (owner-name scenarios) */
+.pp-teams{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.pp-tc{border:1px solid var(--line);background:#fff;border-radius:2px;padding:6px 10px;font:700 13px var(--disp);cursor:pointer;min-height:34px}
+.pp-tc:hover{border-color:var(--ink)}.pp-tc.on{background:var(--blue);border-color:var(--blue);color:#fff}.pp-tc.dead{color:var(--faint)}
+.pp-hero{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--ink2);padding:14px 18px}
+.pp-hero.in{border-left-color:var(--green)}.pp-hero.out{border-left-color:var(--red)}.pp-hero.help{border-left-color:var(--amber)}
+.pp-kick{font:800 11px var(--disp);text-transform:uppercase;letter-spacing:.12em;color:var(--mute)}
+.pp-hero h2{margin:4px 0 10px;font:900 30px/1.08 var(--disp);font-stretch:80%}
+.pp-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pp-root{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid var(--line2)}
+.pp-k2{font:800 11px var(--disp);text-transform:uppercase;letter-spacing:.1em;color:var(--blue);margin-right:2px}
+.pp-rf{font-size:14px;background:var(--blue-bg);border-radius:2px;padding:3px 8px}
+.pp-brs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+@media(max-width:860px){.pp-brs{grid-template-columns:minmax(0,1fr)}}
+.pp-br{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--ink2);border-radius:2px}
+.pp-br.in{border-top-color:var(--green)}.pp-br.out{border-top-color:var(--red)}.pp-br.help,.pp-br.pts{border-top-color:var(--amber)}
+.pp-bh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:11px 16px 9px;border-bottom:1px solid var(--line)}
+.pp-bh h3{margin:0;font:800 17px/1.2 var(--disp);font-stretch:88%}
+.pp-bb{padding:12px 16px 14px}
+.pp-v{font:800 11px var(--disp);text-transform:uppercase;letter-spacing:.06em;padding:4px 7px;border-radius:2px;white-space:nowrap}
+.pp-v.in{color:var(--green);background:var(--green-bg)}.pp-v.out{color:var(--red);background:var(--red-bg)}.pp-v.help,.pp-v.pts{color:var(--amber);background:var(--amber-bg)}
+.pp-final{margin:0;font:800 18px var(--disp);font-stretch:90%}
+.pp-final.in{color:var(--green)}.pp-final.out{color:var(--red)}.pp-final.pts{color:var(--amber)}
+.pp-k{font:800 12px var(--disp);text-transform:uppercase;letter-spacing:.08em;margin:14px 0 6px}
+.pp-k:first-child{margin-top:0}.pp-k.in{color:var(--green)}.pp-k.out{color:var(--red)}
+.pp-lead{font-weight:700;margin:0 0 4px}
+ul.pp-and{list-style:none;margin:0;padding:0}
+ul.pp-and li{position:relative;padding:3px 0 3px 16px;font-size:15px}
+ul.pp-and li::before{content:"";position:absolute;left:3px;top:.85em;width:6px;height:6px;background:var(--ink2);border-radius:1px}
+.pp-list.in ul.pp-and li::before{background:var(--green)}.pp-list.out ul.pp-and li::before{background:var(--red)}
+ul.pp-common{margin:0 0 8px;padding:6px 10px;background:var(--sub);border-radius:2px}
+.pp-scen{border:1px solid var(--line2);border-radius:2px;padding:6px 10px}
+.pp-n{font:800 10px var(--disp);text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
+.pp-or{font:800 10px var(--disp);text-transform:uppercase;letter-spacing:.14em;color:var(--faint);text-align:center;margin:4px 0}
+details.pp-more>summary{font:700 12px var(--disp);text-transform:uppercase;letter-spacing:.05em;color:var(--blue);padding:8px 0 0}
+.pp-pts{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line)}
+.pp-rv{white-space:nowrap;margin-right:6px}
+.pp-gap{font:700 12px var(--disp);font-variant-numeric:tabular-nums;padding:1px 4px;border-radius:2px}
+.pp-gap.up{color:var(--green);background:var(--green-bg)}.pp-gap.dn{color:var(--red);background:var(--red-bg)}
+.pp-chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.pp-cg .seg{display:flex}.pp-cg .seg button{flex:1;min-width:0}
+.pp-res{margin-top:12px;padding:10px 12px;background:var(--sub);border-radius:2px}
+.pp-homehead{margin:0 0 8px;font:800 20px/1.15 var(--disp);font-stretch:85%}
+.pp-homehead.in{color:var(--green)}.pp-homehead.out{color:var(--red)}
+table.pp-board td{white-space:normal}
+@media(max-width:600px){.pp-teams{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px}.pp-tc{flex:none}.pp-hero h2{font-size:26px}}
+.pp-k.pts{color:var(--amber)}
+ul.pp-and li.pp-pl::before{background:var(--amber);border-radius:50%}
+ul.pp-and li.pp-pl{font-weight:600}
 </style>
 </head>
 <body>
@@ -321,11 +371,11 @@ table.odds td.h.hi{color:#fff}
 </div></header>
 <div class="ticker" aria-label="Latest scores"><div class="ticker-in" id="ticker"></div></div>
 <nav class="nav" aria-label="Sections"><div class="nav-in" id="tabs">
-  <a href="#home">Home</a><a href="#standings">Standings</a><a href="#race">Playoff Race</a><a href="#clinch">Scenarios</a><a href="#matchups">Matchups</a><a href="#odds">Odds Tracker</a><a href="#power">Power Rankings</a><a href="#schedule">Schedule</a><a href="#what-if">What If</a><a href="#office">League Office</a>
+  <a href="#home">Home</a><a href="#standings">Standings</a><a href="#race">Playoff Race</a><a href="#paths">Path to Playoffs</a><a href="#matchups">Matchups</a><a href="#odds">Odds Tracker</a><a href="#power">Power Rankings</a><a href="#schedule">Schedule</a><a href="#what-if">What If</a><a href="#office">League Office</a>
 </div></nav>
 <main class="page" id="page"><div id="banner"></div><div id="view"></div></main>
 <div class="footer" id="foot"></div>
-<script>// The Praymakers — league database. Source: ESPN PDFs uploaded 11/30/26; Week 12 final from ESPN scoreboard 12/1/26 10:54 AM ET.
+<script>// The Praymakers — league database. Source: ESPN PDFs uploaded 11/30/26; Week 12 final from ESPN scoreboard 12/1/26 10:54 AM ET; Week 13 from the ESPN league API 12/7/26 11:23 PM ET.
 // Game format: [teamA, scoreA, teamB, scoreB]  (A = listed first on ESPN scoreboard)
 const LEAGUE = {
   name: "The Praymakers",
@@ -338,18 +388,18 @@ const LEAGUE = {
     SB:  { name: "samtism boohoo",            abbr: "sbh",  div: "F", owner: "Jeremie" },
     BBB: { name: "Beer Belly Ballers",        abbr: "BBL",  div: "F", owner: "Darren" },
     SHB: { name: "SH1T BISCUITS",             abbr: "EET",  div: "F", owner: "Elia" },
-    YEM: { name: "You Emeka Me Lemon-ade",    abbr: "JJW",  div: "F", owner: "" },
+    YEM: { name: "You Emeka Me Lemon-ade",    abbr: "JJW",  div: "F", owner: "Johnson" },
     LC:  { name: "Large Canines",             abbr: "LC",   div: "F", owner: "Sion" },
     LH:  { name: "Love Hurts",                abbr: "Luh",  div: "S", owner: "Jonah" },
     MG:  { name: "Mr.Goff n friends",         abbr: "BRY",  div: "S", owner: "Bryan" },
     BN:  { name: "Big Nix, Tight End",        abbr: "Joss", div: "S", owner: "Ethan K." },
-    BJ:  { name: "Bi-JAWN the Baptist",       abbr: "HOME", div: "S", owner: "Gil" },
+    BJ:  { name: "Bi-JAWN the Baptist",       abbr: "HOME", div: "S", owner: "Gilbert" },
     MMT: { name: "Matthew's Monstrous Team",  abbr: "MMT",  div: "S", owner: "Matthew" },
     XLB: { name: "XiaoLongBao",               abbr: "4EVR", div: "S", owner: "Richie" },
-    AR:  { name: "Amon-Ra St. Brown",         abbr: "ARST", div: "H", owner: "Ethan" },
+    AR:  { name: "Amon-Ra St. Brown",         abbr: "ARST", div: "H", owner: "Ethan M." },
     JIT: { name: "Joseph's Imposing Team",    abbr: "JIT",  div: "H", owner: "Joseph" },
     SD1: { name: "Smitty D1 Glazer",          abbr: "CVS",  div: "H", owner: "Christian" },
-    KKJ: { name: "Kesayangan Koko Juju",      abbr: "KKK",  div: "H", owner: "Beth" },
+    KKJ: { name: "Kesayangan Koko Juju",      abbr: "KKK",  div: "H", owner: "Jehuda" },
     JST: { name: "Justin's Smart Team",       abbr: "JST",  div: "H", owner: "Justin" },
     PPR: { name: "PPR Drizzy",                abbr: "SF",   div: "H", owner: "Christopher" },
   },
@@ -367,9 +417,9 @@ const LEAGUE = {
     10: [["CG",98.88,"BBB",119.18],["SHB",97.54,"SB",83.52],["YEM",125.32,"LC",97.56],["LH",69.72,"BN",102.9],["BJ",77.66,"MG",113.52],["MMT",187.06,"XLB",81.08],["AR",130.1,"SD1",96.96],["KKJ",76.74,"JIT",143.68],["JST",76.5,"PPR",95.22]],
     11: [["CG",100.38,"XLB",62.94],["LH",44.58,"JIT",81.52],["MG",91.46,"SD1",105.66],["BBB",115.1,"AR",61.24],["KKJ",72.66,"SHB",60.36],["LC",132.4,"JST",65.46],["SB",88.1,"BN",120.6],["YEM",94.56,"BJ",100.02],["MMT",108.6,"PPR",101.58]],
     12: [["JST",107.96,"CG",119.22],["BJ",88.82,"BBB",95.74],["SB",141.34,"MG",72.52],["AR",94.1,"BN",109.06],["SHB",69.84,"XLB",87.52],["YEM",94.36,"KKJ",73.54],["JIT",128.62,"MMT",135.7],["SD1",113.9,"LH",96.6],["PPR",113.8,"LC",148.44]],
+    13: [["CG",89.5,"SB",58.72],["BBB",60.88,"LC",83.64],["SHB",78.22,"YEM",73.5],["LH",92.48,"MG",82.32],["BN",110.72,"XLB",62.16],["BJ",61,"MMT",107.52],["AR",92.16,"JIT",103.12],["SD1",152.8,"PPR",72.2],["KKJ",103.58,"JST",88.1]],
   },
   schedule: {
-    13: [["CG","SB"],["BBB","LC"],["SHB","YEM"],["LH","MG"],["BN","XLB"],["BJ","MMT"],["AR","JIT"],["SD1","PPR"],["KKJ","JST"]],
     14: [["CG","MMT"],["SD1","BJ"],["JIT","BBB"],["SHB","LH"],["JST","BN"],["XLB","YEM"],["SB","PPR"],["LC","AR"],["KKJ","MG"]],
   },
   // ESPN official standings after Week 11 (validation checkpoint)
@@ -940,10 +990,218 @@ if (typeof module !== "undefined") module.exports = LEAGUE;
   if (typeof module !== "undefined") module.exports.conditionSets = conditionSets; else root.ANALYSIS.conditionSets = conditionSets;
 })(this);
 </script>
-<script>const HISTORY=[{"short": "Upd 1 \u00b7 Wk12 live", "asof": "Mon Nov 30, 12:45 AM ET", "label": "Update 1 \u00b7 Week 12 live (before Monday Night Football)", "when": "ESPN data from Mon Nov 30, 2026, 12:45 AM ET", "note": "Baseline. Weeks 1\u201311 final. Week 12: three matchups finished (samtism boohoo, Big Nix and XiaoLongBao won), six still had Monday night players to go. Odds simulated the rest; exact math assumed the live leaders held.", "teams": {"CG": {"po": 0.4614, "div": 0.041, "top": 0, "seeds": [0, 0.0082, 0.0328, 0.0017, 0.0221, 0.0592, 0.1394, 0.1979]}, "SB": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "BBB": {"po": 0.2443, "div": 0.0241, "top": 0, "seeds": [0, 0.0001, 0.024, 0.0001, 0.012, 0.0439, 0.0712, 0.093]}, "SHB": {"po": 0.9219, "div": 0.8253, "top": 0.0035, "seeds": [0.0035, 0.2324, 0.5894, 0.0007, 0.005, 0.0206, 0.0393, 0.0311]}, "YEM": {"po": 0.1852, "div": 0.1019, "top": 0, "seeds": [0, 0.0006, 0.1014, 0, 0.0015, 0.0111, 0.0212, 0.0494]}, "LC": {"po": 0.2573, "div": 0.0077, "top": 0, "seeds": [0, 0, 0.0077, 0, 0.0074, 0.0491, 0.107, 0.0861]}, "LH": {"po": 0.1752, "div": 0.0108, "top": 0, "seeds": [0, 0.0086, 0.0022, 0, 0.0033, 0.0262, 0.0683, 0.0665]}, "MG": {"po": 0.0257, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.0001, 0.0003, 0.0049, 0.0204]}, "BN": {"po": 0.2446, "div": 0.0001, "top": 0, "seeds": [0, 0, 0.0001, 0, 0.0126, 0.0486, 0.0886, 0.0947]}, "BJ": {"po": 0.0178, "div": 0.0021, "top": 0, "seeds": [0, 0.0004, 0.0016, 0.0001, 0.0004, 0.0017, 0.004, 0.0096]}, "MMT": {"po": 1, "div": 0.9871, "top": 0.2799, "seeds": [0.2799, 0.5153, 0.1919, 0.0012, 0.0061, 0.004, 0.0013, 0.0002]}, "XLB": {"po": 0.0002, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0.0002]}, "AR": {"po": 0.9168, "div": 0.1177, "top": 0.0095, "seeds": [0.0095, 0.1077, 0.0006, 0.1854, 0.2949, 0.1565, 0.0882, 0.074]}, "JIT": {"po": 0.9995, "div": 0.7577, "top": 0.6534, "seeds": [0.6534, 0.0561, 0.0483, 0.1681, 0.0556, 0.0067, 0.0076, 0.0037]}, "SD1": {"po": 0.9999, "div": 0.1216, "top": 0.0537, "seeds": [0.0537, 0.0678, 0.0001, 0.4572, 0.2589, 0.1137, 0.0447, 0.0037]}, "KKJ": {"po": 0.9005, "div": 0.0029, "top": 0, "seeds": [0, 0.0029, 0, 0.1621, 0.2215, 0.3065, 0.1338, 0.0737]}, "JST": {"po": 0.0054, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.0004, 0.0017, 0.0032]}, "PPR": {"po": 0.6443, "div": 0, "top": 0, "seeds": [0, 0, 0, 0.0235, 0.0984, 0.1512, 0.1789, 0.1924]}}}, {"short": "Upd 2 \u00b7 Wk12 final", "asof": "Tue Dec 1, 10:54 AM ET", "label": "Update 2 \u00b7 Week 12 final", "when": "ESPN data from Tue Dec 1, 2026, 10:54 AM ET", "note": "Week 12 final. Monday night flipped one game: Matthew's Monstrous Team came back from 91.70\u2013128.62 to beat Joseph's 135.70\u2013128.62. All other Monday leaders held. Added the Odds over time tab.", "teams": {"CG": {"po": 0.4536, "div": 0.0465, "top": 0, "seeds": [0, 0, 0.0465, 0.0052, 0.0328, 0.0663, 0.1232, 0.1796]}, "SB": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "BBB": {"po": 0.243, "div": 0.0274, "top": 0, "seeds": [0, 0.00105, 0.02635, 0.00465, 0.0246, 0.06595, 0.05045, 0.06995]}, "SHB": {"po": 0.9067, "div": 0.80505, "top": 0.00035, "seeds": [0.00035, 0.12105, 0.68365, 0.00155, 0.0109, 0.02515, 0.0332, 0.03085]}, "YEM": {"po": 0.2056, "div": 0.10955, "top": 0, "seeds": [0, 0, 0.10955, 5e-05, 0.005, 0.01575, 0.02585, 0.0494]}, "LC": {"po": 0.2883, "div": 0.0115, "top": 0, "seeds": [0, 0, 0.0115, 0, 0.00975, 0.05725, 0.1171, 0.0927]}, "LH": {"po": 0.19055, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.004, 0.03035, 0.0807, 0.0755]}, "MG": {"po": 0.02535, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.00055, 0.005, 0.0198]}, "BN": {"po": 0.2478, "div": 0, "top": 0, "seeds": [0, 0, 0, 5e-05, 0.01355, 0.05055, 0.0876, 0.09605]}, "BJ": {"po": 0.0073, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.0001, 0.00075, 0.00645]}, "MMT": {"po": 1, "div": 1, "top": 0.95805, "seeds": [0.95805, 0.02645, 0.0155, 0, 0, 0, 0, 0]}, "XLB": {"po": 0.0001, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0.0001]}, "AR": {"po": 0.90895, "div": 0.20425, "top": 0, "seeds": [0, 0.194, 0.01025, 0.19135, 0.23535, 0.1286, 0.0732, 0.0762]}, "JIT": {"po": 0.9916, "div": 0.4492, "top": 0.0191, "seeds": [0.0191, 0.3376, 0.0925, 0.21355, 0.1133, 0.091, 0.0847, 0.03985]}, "SD1": {"po": 0.9999, "div": 0.3123, "top": 0.0225, "seeds": [0.0225, 0.2856, 0.0042, 0.35675, 0.2114, 0.0781, 0.0393, 0.00205]}, "KKJ": {"po": 0.89315, "div": 0.03425, "top": 0, "seeds": [0, 0.03425, 0, 0.17205, 0.22325, 0.27455, 0.11665, 0.0724]}, "JST": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "PPR": {"po": 0.6381, "div": 0, "top": 0, "seeds": [0, 0, 0, 0.0548, 0.1161, 0.1158, 0.1623, 0.1891]}}}];
-const UPDATE_NOTES={"standings": "Week 12 is final. Monday night flipped one game: Matthew's Monstrous Team came back from 91.70\u2013128.62 down to beat Joseph's Imposing Team 135.70\u2013128.62. Every other Monday leader held: Chubba Gibbler beat Justin's 119.22\u2013107.96, Beer Belly beat Bi-JAWN 95.74\u201388.82, You Emeka beat Kesayangan 94.36\u201373.54, Smitty beat Love Hurts 113.90\u201396.60, Large Canines beat PPR 148.44\u2013113.80. Earlier: samtism boohoo beat Mr.Goff 141.34\u201372.52, Big Nix beat Amon-Ra 109.06\u201394.10, XiaoLongBao beat SH1T BISCUITS 87.52\u201369.84.", "changes": "The comeback reshaped the top. Matthew's chance at the #1 seed went from 28% to 96%, and Joseph's from 65% to 2%. Joseph's division odds fell from 76% to 45%, with Smitty rising from 12% to 31%. Over the full week (end of Week 11 to now), the biggest playoff risers were Chubba Gibbler (25% \u2192 45%), Large Canines (13% \u2192 29%), You Emeka (8% \u2192 21%), Beer Belly (12% \u2192 24%) and Big Nix (14% \u2192 25%). The biggest drops were Mr.Goff (19% \u2192 3%), Love Hurts (35% \u2192 19%), PPR Drizzy (76% \u2192 64%) and Bi-JAWN (9% \u2192 1%). See Odds over time for every week."};
-const ODDS={"sims": 20000, "points": [{"after": 0, "po": {"CG": 45.2, "SB": 44.5, "BBB": 44, "SHB": 44.6, "YEM": 44.4, "LC": 44.4, "LH": 44.3, "MG": 44.5, "BN": 43.9, "BJ": 44.6, "MMT": 44, "XLB": 44.9, "AR": 44.2, "JIT": 44.9, "SD1": 44.6, "KKJ": 44.1, "JST": 44.5, "PPR": 44.3}, "div": {"CG": 17, "SB": 16.6, "BBB": 16.2, "SHB": 17, "YEM": 16.3, "LC": 16.9, "LH": 16.9, "MG": 16.6, "BN": 16.7, "BJ": 16.7, "MMT": 16.6, "XLB": 16.6, "AR": 16.7, "JIT": 16.6, "SD1": 16.6, "KKJ": 16.6, "JST": 16.6, "PPR": 16.9}, "rec": {"CG": "0-0", "SB": "0-0", "BBB": "0-0", "SHB": "0-0", "YEM": "0-0", "LC": "0-0", "LH": "0-0", "MG": "0-0", "BN": "0-0", "BJ": "0-0", "MMT": "0-0", "XLB": "0-0", "AR": "0-0", "JIT": "0-0", "SD1": "0-0", "KKJ": "0-0", "JST": "0-0", "PPR": "0-0"}}, {"after": 1, "po": {"CG": 61.9, "SB": 49.3, "BBB": 29.8, "SHB": 56.1, "YEM": 24.8, "LC": 42.8, "LH": 68.3, "MG": 67.2, "BN": 41.3, "BJ": 12.2, "MMT": 44.6, "XLB": 38.1, "AR": 59.8, "JIT": 45.9, "SD1": 46.4, "KKJ": 71.7, "JST": 14.2, "PPR": 25.7}, "div": {"CG": 28.8, "SB": 20.4, "BBB": 7.8, "SHB": 24.6, "YEM": 6.2, "LC": 12.1, "LH": 33.2, "MG": 30.6, "BN": 13.7, "BJ": 2.6, "MMT": 10.9, "XLB": 8.9, "AR": 25.9, "JIT": 16.7, "SD1": 11.8, "KKJ": 36.7, "JST": 3.1, "PPR": 5.9}, "rec": {"CG": "1-0", "SB": "1-0", "BBB": "0-1", "SHB": "1-0", "YEM": "0-1", "LC": "0-1", "LH": "1-0", "MG": "1-0", "BN": "1-0", "BJ": "0-1", "MMT": "0-1", "XLB": "0-1", "AR": "1-0", "JIT": "1-0", "SD1": "0-1", "KKJ": "1-0", "JST": "0-1", "PPR": "0-1"}}, {"after": 2, "po": {"CG": 76.3, "SB": 68.8, "BBB": 13.9, "SHB": 67.9, "YEM": 9.4, "LC": 24.6, "LH": 78.2, "MG": 50.6, "BN": 34.7, "BJ": 34.5, "MMT": 58.5, "XLB": 15.1, "AR": 56.2, "JIT": 31.8, "SD1": 47.7, "KKJ": 86.2, "JST": 12.8, "PPR": 32.8}, "div": {"CG": 36.2, "SB": 28.5, "BBB": 2.1, "SHB": 28.2, "YEM": 1.3, "LC": 3.7, "LH": 42.2, "MG": 17.3, "BN": 10.4, "BJ": 9.3, "MMT": 18.4, "XLB": 2.3, "AR": 18.5, "JIT": 8.3, "SD1": 10.1, "KKJ": 53.7, "JST": 2.2, "PPR": 7.2}, "rec": {"CG": "2-0", "SB": "2-0", "BBB": "0-2", "SHB": "2-0", "YEM": "0-2", "LC": "0-2", "LH": "2-0", "MG": "1-1", "BN": "1-1", "BJ": "1-1", "MMT": "1-1", "XLB": "0-2", "AR": "1-1", "JIT": "1-1", "SD1": "1-1", "KKJ": "2-0", "JST": "0-2", "PPR": "1-1"}}, {"after": 3, "po": {"CG": 68.3, "SB": 48.4, "BBB": 22.1, "SHB": 87.7, "YEM": 10.6, "LC": 10.5, "LH": 77.5, "MG": 69, "BN": 18.3, "BJ": 50.4, "MMT": 83, "XLB": 8.7, "AR": 66, "JIT": 10.6, "SD1": 36.7, "KKJ": 96.4, "JST": 7.9, "PPR": 28.1}, "div": {"CG": 24.8, "SB": 14.5, "BBB": 2.9, "SHB": 54.7, "YEM": 1.8, "LC": 1.3, "LH": 32.5, "MG": 22.9, "BN": 2.9, "BJ": 11.9, "MMT": 29.3, "XLB": 0.6, "AR": 17.5, "JIT": 1.4, "SD1": 2.9, "KKJ": 74, "JST": 0.8, "PPR": 3.4}, "rec": {"CG": "2-1", "SB": "2-1", "BBB": "1-2", "SHB": "3-0", "YEM": "1-2", "LC": "0-3", "LH": "3-0", "MG": "2-1", "BN": "1-2", "BJ": "2-1", "MMT": "2-1", "XLB": "0-3", "AR": "2-1", "JIT": "1-2", "SD1": "1-2", "KKJ": "3-0", "JST": "0-3", "PPR": "1-2"}}, {"after": 4, "po": {"CG": 68.3, "SB": 25.4, "BBB": 36.4, "SHB": 75, "YEM": 3.2, "LC": 31.1, "LH": 86.3, "MG": 57.7, "BN": 40.7, "BJ": 41.9, "MMT": 69.4, "XLB": 24.7, "AR": 44.7, "JIT": 12, "SD1": 11.9, "KKJ": 90.4, "JST": 19.8, "PPR": 61}, "div": {"CG": 35.1, "SB": 7, "BBB": 10.1, "SHB": 40.6, "YEM": 0.4, "LC": 6.7, "LH": 53.8, "MG": 14.5, "BN": 9.6, "BJ": 8.2, "MMT": 11.6, "XLB": 2.4, "AR": 13.7, "JIT": 3.2, "SD1": 1.3, "KKJ": 56.3, "JST": 4.2, "PPR": 21.4}, "rec": {"CG": "3-1", "SB": "2-2", "BBB": "2-2", "SHB": "3-1", "YEM": "1-3", "LC": "1-3", "LH": "4-0", "MG": "2-2", "BN": "2-2", "BJ": "2-2", "MMT": "2-2", "XLB": "1-3", "AR": "2-2", "JIT": "2-2", "SD1": "1-3", "KKJ": "3-1", "JST": "1-3", "PPR": "2-2"}}, {"after": 5, "po": {"CG": 54.6, "SB": 12.2, "BBB": 20.7, "SHB": 88.9, "YEM": 6.1, "LC": 28.3, "LH": 72.2, "MG": 65.5, "BN": 25.2, "BJ": 27.6, "MMT": 59, "XLB": 56.6, "AR": 26, "JIT": 21.5, "SD1": 38.8, "KKJ": 91.5, "JST": 31.5, "PPR": 73.8}, "div": {"CG": 21.5, "SB": 3.3, "BBB": 3.3, "SHB": 65.9, "YEM": 1.3, "LC": 4.7, "LH": 39.8, "MG": 26.4, "BN": 6.6, "BJ": 5.4, "MMT": 9.8, "XLB": 12, "AR": 4.9, "JIT": 4.4, "SD1": 4, "KKJ": 53.4, "JST": 5.6, "PPR": 27.7}, "rec": {"CG": "3-2", "SB": "2-3", "BBB": "2-3", "SHB": "4-1", "YEM": "2-3", "LC": "1-4", "LH": "4-1", "MG": "3-2", "BN": "2-3", "BJ": "2-3", "MMT": "2-3", "XLB": "2-3", "AR": "2-3", "JIT": "3-2", "SD1": "2-3", "KKJ": "4-1", "JST": "2-3", "PPR": "3-2"}}, {"after": 6, "po": {"CG": 69.7, "SB": 5.8, "BBB": 7.4, "SHB": 82.8, "YEM": 11.9, "LC": 11, "LH": 58.8, "MG": 37.3, "BN": 33.4, "BJ": 38, "MMT": 73.1, "XLB": 42.1, "AR": 48.4, "JIT": 33.6, "SD1": 52.3, "KKJ": 88.2, "JST": 51.3, "PPR": 54.9}, "div": {"CG": 38, "SB": 2.2, "BBB": 1.5, "SHB": 54, "YEM": 2.7, "LC": 1.5, "LH": 31.3, "MG": 12.4, "BN": 12.1, "BJ": 11.3, "MMT": 24, "XLB": 8.9, "AR": 11.2, "JIT": 8.7, "SD1": 8.4, "KKJ": 45.2, "JST": 12.3, "PPR": 14.3}, "rec": {"CG": "4-2", "SB": "2-4", "BBB": "2-4", "SHB": "4-2", "YEM": "3-3", "LC": "1-5", "LH": "4-2", "MG": "3-3", "BN": "3-3", "BJ": "3-3", "MMT": "3-3", "XLB": "2-4", "AR": "3-3", "JIT": "4-2", "SD1": "3-3", "KKJ": "4-2", "JST": "3-3", "PPR": "3-3"}}, {"after": 7, "po": {"CG": 53.1, "SB": 2.4, "BBB": 12.9, "SHB": 92.6, "YEM": 4.5, "LC": 20.5, "LH": 42.4, "MG": 21.9, "BN": 19.3, "BJ": 54.6, "MMT": 87, "XLB": 52, "AR": 60.3, "JIT": 20.3, "SD1": 73.9, "KKJ": 73.9, "JST": 35.1, "PPR": 73.5}, "div": {"CG": 11.7, "SB": 0.8, "BBB": 1.7, "SHB": 81.5, "YEM": 1, "LC": 3.2, "LH": 14.7, "MG": 5.3, "BN": 3.5, "BJ": 19.6, "MMT": 42.9, "XLB": 14.1, "AR": 22.1, "JIT": 3.7, "SD1": 22.8, "KKJ": 22, "JST": 5.6, "PPR": 23.8}, "rec": {"CG": "4-3", "SB": "2-5", "BBB": "3-4", "SHB": "5-2", "YEM": "3-4", "LC": "2-5", "LH": "4-3", "MG": "3-4", "BN": "3-4", "BJ": "4-3", "MMT": "4-3", "XLB": "3-4", "AR": "4-3", "JIT": "4-3", "SD1": "4-3", "KKJ": "4-3", "JST": "3-4", "PPR": "4-3"}}, {"after": 8, "po": {"CG": 38.2, "SB": 1, "BBB": 7.7, "SHB": 87.1, "YEM": 12.6, "LC": 28.7, "LH": 59, "MG": 10.2, "BN": 5.8, "BJ": 36.9, "MMT": 91.9, "XLB": 33, "AR": 85.5, "JIT": 39.3, "SD1": 78.9, "KKJ": 84.6, "JST": 48.5, "PPR": 51.2}, "div": {"CG": 10.4, "SB": 0.6, "BBB": 1.6, "SHB": 74.2, "YEM": 4.7, "LC": 8.5, "LH": 27.5, "MG": 2.6, "BN": 0.7, "BJ": 12, "MMT": 51.9, "XLB": 5.3, "AR": 35.2, "JIT": 7.3, "SD1": 19.9, "KKJ": 25.5, "JST": 6.1, "PPR": 6}, "rec": {"CG": "4-4", "SB": "2-6", "BBB": "3-5", "SHB": "5-3", "YEM": "4-4", "LC": "3-5", "LH": "5-3", "MG": "3-5", "BN": "3-5", "BJ": "4-4", "MMT": "5-3", "XLB": "3-5", "AR": "5-3", "JIT": "5-3", "SD1": "5-3", "KKJ": "5-3", "JST": "4-4", "PPR": "4-4"}}, {"after": 9, "po": {"CG": 24.9, "SB": 0.1, "BBB": 2.1, "SHB": 97.1, "YEM": 5.9, "LC": 15, "LH": 79, "MG": 14.6, "BN": 2.5, "BJ": 18.1, "MMT": 96.2, "XLB": 16.2, "AR": 93.3, "JIT": 60, "SD1": 91.1, "KKJ": 95.1, "JST": 24.4, "PPR": 64.4}, "div": {"CG": 2.2, "SB": 0.1, "BBB": 0.2, "SHB": 92.9, "YEM": 2.2, "LC": 2.5, "LH": 38.1, "MG": 2.5, "BN": 0.1, "BJ": 3.7, "MMT": 54.7, "XLB": 0.8, "AR": 37.2, "JIT": 7.3, "SD1": 20.4, "KKJ": 29.6, "JST": 0.5, "PPR": 4.9}, "rec": {"CG": "4-5", "SB": "2-7", "BBB": "3-6", "SHB": "6-3", "YEM": "4-5", "LC": "3-6", "LH": "6-3", "MG": "4-5", "BN": "3-6", "BJ": "4-5", "MMT": "6-3", "XLB": "3-6", "AR": "6-3", "JIT": "6-3", "SD1": "6-3", "KKJ": "6-3", "JST": "4-5", "PPR": "5-4"}}, {"after": 10, "po": {"CG": 11.5, "SB": 0, "BBB": 4.7, "SHB": 98.7, "YEM": 19.2, "LC": 4.4, "LH": 60.8, "MG": 30.5, "BN": 5.2, "BJ": 5.6, "MMT": 99.7, "XLB": 5.6, "AR": 98.9, "JIT": 85.7, "SD1": 87.5, "KKJ": 87.7, "JST": 12.4, "PPR": 81.8}, "div": {"CG": 0.2, "SB": 0, "BBB": 0.1, "SHB": 94.1, "YEM": 5.6, "LC": 0, "LH": 12, "MG": 3.1, "BN": 0, "BJ": 0.4, "MMT": 84.5, "XLB": 0, "AR": 64.6, "JIT": 21.3, "SD1": 4.8, "KKJ": 4.4, "JST": 0, "PPR": 5}, "rec": {"CG": "4-6", "SB": "2-8", "BBB": "4-6", "SHB": "7-3", "YEM": "5-5", "LC": "3-7", "LH": "6-4", "MG": "5-5", "BN": "4-6", "BJ": "4-6", "MMT": "7-3", "XLB": "3-7", "AR": "7-3", "JIT": "7-3", "SD1": "6-4", "KKJ": "6-4", "JST": "4-6", "PPR": "6-4"}}, {"after": 11, "po": {"CG": 24.6, "SB": 0, "BBB": 11.8, "SHB": 97.5, "YEM": 8.3, "LC": 12.9, "LH": 35, "MG": 19.3, "BN": 13.9, "BJ": 9.4, "MMT": 100, "XLB": 0, "AR": 96.1, "JIT": 98.9, "SD1": 96.3, "KKJ": 96.4, "JST": 3.5, "PPR": 75.8}, "div": {"CG": 1, "SB": 0, "BBB": 0.6, "SHB": 94.1, "YEM": 3.9, "LC": 0.4, "LH": 1.8, "MG": 0.2, "BN": 0, "BJ": 0.4, "MMT": 97.5, "XLB": 0, "AR": 36.3, "JIT": 38.9, "SD1": 9.5, "KKJ": 12.4, "JST": 0, "PPR": 2.9}, "rec": {"CG": "5-6", "SB": "2-9", "BBB": "5-6", "SHB": "7-4", "YEM": "5-6", "LC": "4-7", "LH": "6-5", "MG": "5-6", "BN": "5-6", "BJ": "5-6", "MMT": "8-3", "XLB": "3-8", "AR": "7-4", "JIT": "8-3", "SD1": "7-4", "KKJ": "7-4", "JST": "4-7", "PPR": "6-5"}}, {"after": 12, "po": {"CG": 45.4, "SB": 0, "BBB": 24.3, "SHB": 90.7, "YEM": 20.6, "LC": 28.8, "LH": 19.1, "MG": 2.5, "BN": 24.8, "BJ": 0.7, "MMT": 100, "XLB": 0, "AR": 90.9, "JIT": 99.2, "SD1": 100, "KKJ": 89.3, "JST": 0, "PPR": 63.8}, "div": {"CG": 4.7, "SB": 0, "BBB": 2.7, "SHB": 80.5, "YEM": 11, "LC": 1.1, "LH": 0, "MG": 0, "BN": 0, "BJ": 0, "MMT": 100, "XLB": 0, "AR": 20.4, "JIT": 44.9, "SD1": 31.2, "KKJ": 3.4, "JST": 0, "PPR": 0}, "rec": {"CG": "6-6", "SB": "3-9", "BBB": "6-6", "SHB": "7-5", "YEM": "6-6", "LC": "5-7", "LH": "6-6", "MG": "5-7", "BN": "6-6", "BJ": "5-7", "MMT": "9-3", "XLB": "4-8", "AR": "7-5", "JIT": "8-4", "SD1": "8-4", "KKJ": "7-5", "JST": "4-8", "PPR": "6-6"}}]};
-const RECAP={"pregame": {"1": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5], "2": [0.454, 0.6, 0.526, 0.555, 0.563, 0.492, 0.583, 0.542, 0.55], "3": [0.527, 0.536, 0.615, 0.547, 0.518, 0.533, 0.512, 0.488, 0.453], "4": [0.637, 0.402, 0.543, 0.412, 0.475, 0.598, 0.574, 0.347, 0.405], "5": [0.433, 0.603, 0.527, 0.453, 0.544, 0.364, 0.485, 0.474, 0.632], "6": [0.521, 0.351, 0.424, 0.433, 0.433, 0.456, 0.462, 0.505, 0.347], "7": [0.468, 0.456, 0.598, 0.502, 0.607, 0.579, 0.44, 0.504, 0.639], "8": [0.457, 0.392, 0.456, 0.407, 0.693, 0.559, 0.551, 0.32, 0.359], "9": [0.444, 0.423, 0.652, 0.489, 0.59, 0.38, 0.481, 0.688, 0.514], "10": [0.593, 0.699, 0.343, 0.535, 0.53, 0.558, 0.499, 0.691, 0.478], "11": [0.45, 0.518, 0.399, 0.356, 0.472, 0.538, 0.447, 0.457, 0.65], "12": [0.472, 0.509, 0.433, 0.589, 0.527, 0.382, 0.257, 0.643, 0.475]}, "top": {"12": {"JST": [["J. Smith-Njigba", 26.8], ["B. Young", 20.16], ["A. Jones Sr.", 14]], "CG": [["J. Gibbs", 48.2], ["J. Taylor", 32.9], ["T. Shough", 13.22]], "BJ": [["B. Robinson", 26.3], ["C. Ward", 24.42], ["T. Warren", 12.3]], "BBB": [["D. Samuel Sr.", 16.9], ["J. Hill", 14.5], ["J. Williams", 14]], "SB": [["D. Swift", 29.2], ["PIT D/ST", 26], ["D. Prescott", 25.54]], "MG": [["J. Goff", 15.82], ["T. Etienne Jr.", 11.9], ["M. Nabers", 11.7]], "AR": [["C. Williams", 25.3], ["A. St. Brown", 21.6], ["K. Williams", 16.5]], "BN": [["J. Cook III", 19.5], ["T. Hockenson", 18.3], ["N. Collins", 16.2]], "SHB": [["C. Stroud", 24.54], ["C. Watson", 16.5], ["DEN D/ST", 8]], "XLB": [["O. Gordon II", 18.3], ["T. Lawrence", 16.42], ["S. LaPorta", 14.4]], "YEM": [["E. Egbuka", 20.4], ["E. Johnson", 19.6], ["M. Lemon", 16.1]], "KKJ": [["WSH D/ST", 20], ["G. Kittle", 13.5], ["A. Szmyt", 8]], "JIT": [["B. Corum", 28.5], ["R. Odunze", 26.7], ["O. Hampton", 19.9]], "MMT": [["C. Hubbard", 44], ["C. Olave", 19.9], ["C. McCaffrey", 19.1]], "SD1": [["J. Williams", 33.3], ["C. Tate", 22.1], ["J. Croskey-Merritt", 15.7]], "LH": [["R. Stevenson", 42], ["K. Fairbairn", 17], ["K. Monangai", 15.9]], "PPR": [["C. Lamb", 20.4], ["M. Mayer", 18.3], ["MIN D/ST", 17]], "LC": [["B. Irving", 29.7], ["Z. Flowers", 22], ["C. Rodriguez Jr.", 21.8]]}}, "preMNF": {"12": {"JST_CG": {"a": 74.1, "b": 119.22, "ya": 2, "yb": 1}, "BJ_BBB": {"a": 80.82, "b": 89.44, "ya": 1, "yb": 1}, "SB_MG": {"a": 141.34, "b": 72.52, "ya": 0, "yb": 0}, "AR_BN": {"a": 94.1, "b": 109.06, "ya": 0, "yb": 0}, "SHB_XLB": {"a": 69.84, "b": 87.52, "ya": 0, "yb": 0}, "YEM_KKJ": {"a": 73.96, "b": 73.54, "ya": 1, "yb": 0}, "JIT_MMT": {"a": 128.62, "b": 91.7, "ya": 0, "yb": 1}, "SD1_LH": {"a": 106.9, "b": 96.6, "ya": 2, "yb": 0}, "PPR_LC": {"a": 113.8, "b": 118.74, "ya": 0, "yb": 1}}}};</script>
+<script>// Praymakers "Path to the Playoffs": exact scenarios over every win/loss combination of the
+// remaining games. Points-for tiebreakers are never assumed: a combination is "in" only if the
+// team is in no matter how the points finish, "out" only if it is out no matter what, and
+// anything else is flagged as "decided by points" with the exact rivals involved.
+(function (root) {
+  "use strict";
+  function popc(x) { let c = 0; while (x) { x &= x - 1; c++; } return c; }
+
+  // ---- exact cube cover: every outcome in `on` is covered by cubes made only of `allowed` outcomes ----
+  function cover(k, on, allowed, fixMask, fixVal, order) {
+    const M = 1 << k, FULL = M - 1; const covered = new Uint8Array(M); const cubes = [];
+    const each = (mask, val, f) => { const free = FULL & ~mask; for (let sub = free; ; sub = (sub - 1) & free) { if (f(val | sub) === false) return false; if (!sub) break; } return true; };
+    const ok = (mask, val) => each(mask, val, (m) => !!allowed[m]);
+    const gain = (mask, val) => { let g = 0; each(mask, val, (m) => { if (on[m] && !covered[m]) g++; }); return g; };
+    const expand = (m, ord) => { let mask = FULL; for (const b of ord) { if (fixMask & (1 << b)) continue; const nm = mask & ~(1 << b); if (ok(nm, m & nm)) mask = nm; } return { mask, val: m & mask }; };
+    const orders = [order];
+    for (let r = 1; r < Math.min(order.length, 8); r++) orders.push(order.slice(r).concat(order.slice(0, r)));
+    orders.push(order.slice().reverse());
+    for (let m = 0; m < M; m++) {
+      if ((m & fixMask) !== fixVal || !on[m] || covered[m]) continue;
+      let best = null, bg = -1;
+      for (const o of orders) { const c = expand(m, o); const g = gain(c.mask, c.val); if (g > bg || (g === bg && popc(c.mask) < popc(best.mask))) { bg = g; best = c; } }
+      cubes.push(best); each(best.mask, best.val, (x) => { covered[x] = 1; });
+    }
+    // drop cubes that are fully covered by others
+    cubes.sort((a, b) => popc(a.mask) - popc(b.mask));
+    const cnt = new Uint16Array(M);
+    cubes.forEach((c) => each(c.mask, c.val, (m) => { if (on[m]) cnt[m]++; }));
+    const keep = [];
+    for (let i = cubes.length - 1; i >= 0; i--) {
+      const c = cubes[i]; let needed = false;
+      each(c.mask, c.val, (m) => { if (on[m] && cnt[m] === 1) needed = true; });
+      if (needed) keep.push(c); else each(c.mask, c.val, (m) => { if (on[m]) cnt[m]--; });
+    }
+    return keep.sort((a, b) => popc(a.mask) - popc(b.mask));
+  }
+
+  function build(E, L) {
+    const { N, games, base } = E;
+    const k = games.length, M = 1 << k;
+    const st = E.cloneState(base), seed = new Int8Array(N);
+    // two opposite orderings of everyone else's points, so no result depends on one assumed order
+    const pfA = Array.from(base.pf), pfB = pfA.map((x) => -x);
+    function fill(m, s) {
+      s = s || st;
+      s.w.set(base.w); s.l.set(base.l); s.hw.set(base.hw); s.hg.set(base.hg); s.dw.set(base.dw); s.dl.set(base.dl); s.pf.set(base.pf); s.pa.set(base.pa);
+      for (let b = 0; b < k; b++) { const g = games[b]; E.applyGame(s, g.a, g.b, null, null, ((m >> b) & 1) === 0); }
+      return s;
+    }
+    const seedOf = (s, pf, t) => { E.seedAll(s, pf, "division", seed); return seed[t]; };
+    const ownBits = (t) => games.map((g, b) => (g.a === t || g.b === t ? b : -1)).filter((b) => b >= 0);
+    const winVal = (t, b, win) => { const g = games[b]; return (win ? g.b === t : g.a === t) ? 1 << b : 0; }; // bit value meaning "t wins/loses game b"
+
+    // ---- exact seed range per combination, over every way the points could finish ----
+    // A team's seed can only depend on (1) the points order among the teams with its own number of wins
+    // and (2) who wins each other division when that division's leaders are tied. We enumerate both.
+    function perms(a) { if (a.length <= 1) return [a.slice()]; const o = []; a.forEach((x, i) => perms(a.slice(0, i).concat(a.slice(i + 1))).forEach((p) => o.push([x].concat(p)))); return o; }
+    const permCache = {};
+    const permsOf = (n) => permCache[n] || (permCache[n] = perms(Array.from({ length: n }, (_, i) => i)));
+    // calls f(pf, ord) for every arrangement relevant to t in state s (ord = t's group, best points first)
+    function arrangements(s, t, f) {
+      const grp = [t]; for (let j = 0; j < N; j++) if (j !== t && s.w[j] === s.w[t]) grp.push(j);
+      const inG = new Uint8Array(N); grp.forEach((j) => (inG[j] = 1));
+      const divTies = [];
+      E.divMembers.forEach((mem) => {
+        let mx = -1; for (const j of mem) if (s.w[j] > mx) mx = s.w[j];
+        const lead = mem.filter((j) => s.w[j] === mx);
+        if (lead.length > 1 && !inG[lead[0]]) divTies.push(lead);
+      });
+      const pf = pfA.slice(), P = permsOf(grp.length), ord = new Array(grp.length), tops = [];
+      const rec = (d) => {
+        if (d === divTies.length) { for (const p of P) { for (let r = 0; r < p.length; r++) { ord[r] = grp[p[r]]; pf[ord[r]] = 1e6 - r; } if (f(pf, ord, tops.join(",")) === false) return false; } return true; }
+        for (const top of divTies[d]) { tops[d] = top; divTies[d].forEach((j, i) => (pf[j] = j === top ? 5e5 : 4e5 - i)); if (rec(d + 1) === false) return false; }
+        return true;
+      };
+      rec(0);
+      return grp;
+    }
+    // every team's best/worst seed for every combination. Teams with the same number of wins share
+    // their arrangements, so each group is enumerated once. Runs in slices so a page can stay responsive.
+    let HI = null, LO = null, doneM = 0;
+    function boundsStep(budgetMs) {
+      if (!HI) { HI = new Int8Array(M * N).fill(99); LO = new Int8Array(M * N); }
+      const t0 = Date.now();
+      while (doneM < M) {
+        const m = doneM++; fill(m);
+        const seen = new Set();
+        for (let t = 0; t < N; t++) {
+          if (seen.has(st.w[t])) continue; seen.add(st.w[t]);
+          const grp = arrangements(st, t, (pf, ord) => { E.seedAll(st, pf, "division", seed); for (const j of ord) { const x = seed[j], i = m * N + j; if (x < HI[i]) HI[i] = x; if (x > LO[i]) LO[i] = x; } });
+        }
+        if (budgetMs != null && Date.now() - t0 > budgetMs) break;
+      }
+      return doneM / M;
+    }
+    const bCache = {};
+    function bounds(t) {
+      if (bCache[t]) return bCache[t];
+      while (doneM < M) boundsStep();
+      const hi = new Int8Array(M), lo = new Int8Array(M);
+      for (let m = 0; m < M; m++) { hi[m] = HI[m * N + t]; lo[m] = LO[m * N + t]; }
+      return (bCache[t] = { hi, lo });
+    }
+    const sat = (tg, s) => tg.type === "po" ? s <= 8 : tg.type === "div" ? s <= 3 : tg.type === "top" ? s === 1 : s === tg.s;
+    const sCache = {};
+    // 2 = guaranteed, 1 = depends on points, 0 = impossible
+    function status(t, tg) {
+      const key = t + ":" + tg.type + ":" + (tg.s || 0); if (sCache[key]) return sCache[key];
+      const { hi, lo } = bounds(t), out = new Uint8Array(M);
+      for (let m = 0; m < M; m++) {
+        if (tg.type === "seed") out[m] = hi[m] === tg.s && lo[m] === tg.s ? 2 : hi[m] <= tg.s && tg.s <= lo[m] ? 1 : 0;
+        else out[m] = sat(tg, lo[m]) ? 2 : sat(tg, hi[m]) ? 1 : 0;
+      }
+      return (sCache[key] = out);
+    }
+
+    // ---- the points condition for one points-dependent combination ----
+    // returns { R: rivals whose points matter, q: t needs more points than at least q of R } or { complex:true, R }
+    function clause(t, tg, m) {
+      const s = fill(m, E.cloneState(base));
+      const val = new Map(), rows = [];
+      const grp = arrangements(s, t, (pf, ord, dk) => { const v = sat(tg, seedOf(s, pf, t)); const o = ord.slice(); val.set(dk + "|" + o.join(","), v); rows.push({ o, dk, v }); });
+      const rivals = grp.filter((j) => j !== t);
+      // a rival matters if swapping it with t (adjacent in the points order) changes the result
+      const rel = rivals.filter((j) => rows.some(({ o, dk, v }) => { const a = o.indexOf(t), b = o.indexOf(j); if (Math.abs(a - b) !== 1) return false; const o2 = o.slice(); o2[a] = j; o2[b] = t; return val.get(dk + "|" + o2.join(",")) !== v; }))
+        .sort((a, b) => pfA[b] - pfA[a]);
+      for (let q = 1; q <= rel.length; q++)
+        if (rows.every(({ o, v }) => { const pt = o.indexOf(t); return (rel.filter((j) => o.indexOf(j) > pt).length >= q) === v; })) return { R: rel, q };
+      // rivals who finish ahead of t in every losing arrangement: t can only miss if all of them pass it
+      const outRows = rows.filter((r) => !r.v);
+      const need = rel.filter((j) => outRows.length && outRows.every(({ o }) => o.indexOf(j) < o.indexOf(t)));
+      return { complex: true, R: rel.length ? rel : rivals.sort((a, b) => pfA[b] - pfA[a]), need };
+    }
+
+    // importance of each game for t's target: how often flipping it changes the status
+    function relevance(t, tg) {
+      const s = status(t, tg), r = new Float64Array(k);
+      for (let m = 0; m < M; m++) for (let b = 0; b < k; b++) { const m2 = m ^ (1 << b); if (m2 > m && s[m] !== s[m2]) r[b]++; }
+      return r;
+    }
+
+    // ---- full scenarios, grouped by t's own results (used when the bits outside t's games are few) ----
+    function scenarios(t, tg) {
+      const s = status(t, tg), own = ownBits(t), rel = relevance(t, tg);
+      const others = games.map((_, b) => b).filter((b) => !own.includes(b)).sort((a, b) => rel[a] - rel[b]); // least relevant dropped first
+      const groups = [];
+      const nOwn = own.length;
+      for (let c = 0; c < 1 << nOwn; c++) {
+        let fm = 0, fv = 0; const res = [];
+        own.forEach((b, i) => { const win = ((c >> i) & 1) === 0; fm |= 1 << b; fv |= winVal(t, b, win); res.push({ b, win }); });
+        let g = 0, p = 0, x = 0; const onG = new Uint8Array(M), onX = new Uint8Array(M);
+        for (let m = 0; m < M; m++) if ((m & fm) === fv) { if (s[m] === 2) { g++; onG[m] = 1; } else if (s[m] === 1) p++; else { x++; onX[m] = 1; } }
+        const grp = { own: res, n: g + p + x, g, p, x, inCubes: [], outCubes: [], rivals: [] };
+        if (g && g < grp.n) grp.inCubes = cover(k, onG, onG, fm, fv, others);
+        if (x && x < grp.n) grp.outCubes = cover(k, onX, onX, fm, fv, others);
+        if (p) { // points-dependent combinations, grouped by the exact points condition
+          const byKey = new Map();
+          for (let m = 0; m < M; m++) if ((m & fm) === fv && s[m] === 1) { const c = clause(t, tg, m); const key = (c.complex ? "c" + c.need.join(".") + "|" : "q" + c.q + "|") + c.R.join("."); let e = byKey.get(key); if (!e) byKey.set(key, (e = { clause: c, on: new Uint8Array(M) })); e.on[m] = 1; }
+          if (byKey.size <= 4) grp.ptsGroups = [...byKey.values()].map((e) => { const al = new Uint8Array(M); for (let m = 0; m < M; m++) al[m] = e.on[m] || s[m] === 2 ? 1 : 0; return { clause: e.clause, cubes: cover(k, e.on, al, fm, fv, others) }; });
+        }
+        if (p) { // who t could be tied with on points
+          const cnt = new Map();
+          for (let m = 0; m < M; m++) if ((m & fm) === fv && s[m] === 1) clause(t, tg, m).R.forEach((j) => cnt.set(j, (cnt.get(j) || 0) + 1));
+          grp.rivals = [...cnt.entries()].sort((a, b) => b[1] - a[1]).map(([j, n]) => ({ j, n }));
+        }
+        groups.push(grp);
+      }
+      return groups;
+    }
+
+    // ---- what can be decided in one week (results of `week` only; every later result still open) ----
+    function weekScenarios(t, tg, week) {
+      const s = status(t, tg);
+      const wb = games.map((g, b) => (g.week === week ? b : -1)).filter((b) => b >= 0), kw = wb.length, MW = 1 << kw;
+      let wm = 0; wb.forEach((b) => (wm |= 1 << b));
+      const allG = new Uint8Array(MW).fill(1), allX = new Uint8Array(MW).fill(1);
+      for (let m = 0; m < M; m++) {
+        let c = 0; for (let i = 0; i < kw; i++) if ((m >> wb[i]) & 1) c |= 1 << i;
+        if (s[m] !== 2) allG[c] = 0; if (s[m] !== 0) allX[c] = 0;
+      }
+      const ownI = wb.map((b, i) => (games[b].a === t || games[b].b === t ? i : -1)).filter((i) => i >= 0);
+      const order = wb.map((_, i) => i).sort((a, b) => (ownI.includes(a) ? 1 : 0) - (ownI.includes(b) ? 1 : 0));
+      const map = (cubes) => cubes.map((c) => { let mask = 0, val = 0; for (let i = 0; i < kw; i++) if ((c.mask >> i) & 1) { mask |= 1 << wb[i]; if ((c.val >> i) & 1) val |= 1 << wb[i]; } return { mask, val }; });
+      const anyG = allG.some((x) => x), anyX = allX.some((x) => x);
+      return {
+        week, clinch: anyG ? map(cover(kw, allG, allG, 0, 0, order)) : [], elim: anyX ? map(cover(kw, allX, allX, 0, 0, order)) : [],
+        always: allG.every((x) => x), never: allX.every((x) => x),
+      };
+    }
+
+    function summary(t) {
+      const po = status(t, { type: "po" }), dv = status(t, { type: "div" }), top = status(t, { type: "top" }), { hi, lo } = bounds(t);
+      const own = ownBits(t); let fm = 0, fv = 0; own.forEach((b) => { fm |= 1 << b; fv |= winVal(t, b, true); });
+      let lv = 0; own.forEach((b) => (lv |= winVal(t, b, false)));
+      const agg = (arr, f) => { let g = 0, p = 0, x = 0; for (let m = 0; m < M; m++) if (!f || f(m)) { if (arr[m] === 2) g++; else if (arr[m] === 1) p++; else x++; } return { g, p, x, n: g + p + x }; };
+      let best = 99, worst = 0; const possible = new Uint8Array(N + 2);
+      for (let m = 0; m < M; m++) { if (hi[m] < best) best = hi[m]; if (lo[m] > worst) worst = lo[m]; for (let s2 = hi[m]; s2 <= lo[m]; s2++) possible[s2] = 1; }
+      return {
+        po: agg(po), div: agg(dv), top: agg(top), winOut: agg(po, (m) => (m & fm) === fv), loseOut: agg(po, (m) => (m & fm) === lv),
+        divWinOut: agg(dv, (m) => (m & fm) === fv), best, worst, possible, own,
+      };
+    }
+    return { k, M, games, boundsStep, fill, bounds, status, clause, scenarios, weekScenarios, summary, ownBits, winVal, cover };
+  }
+  const api = { build, cover };
+  if (typeof module !== "undefined") module.exports = api; else root.PATHS = api;
+})(this);
+</script>
+<script>const HISTORY=[{"short": "Upd 1 \u00b7 Wk12 live", "asof": "Mon Nov 30, 12:45 AM ET", "label": "Update 1 \u00b7 Week 12 live (before Monday Night Football)", "when": "ESPN data from Mon Nov 30, 2026, 12:45 AM ET", "note": "Baseline. Weeks 1\u201311 final. Week 12: three matchups finished (samtism boohoo, Big Nix and XiaoLongBao won), six still had Monday night players to go. Odds simulated the rest; exact math assumed the live leaders held.", "teams": {"CG": {"po": 0.4614, "div": 0.041, "top": 0, "seeds": [0, 0.0082, 0.0328, 0.0017, 0.0221, 0.0592, 0.1394, 0.1979]}, "SB": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "BBB": {"po": 0.2443, "div": 0.0241, "top": 0, "seeds": [0, 0.0001, 0.024, 0.0001, 0.012, 0.0439, 0.0712, 0.093]}, "SHB": {"po": 0.9219, "div": 0.8253, "top": 0.0035, "seeds": [0.0035, 0.2324, 0.5894, 0.0007, 0.005, 0.0206, 0.0393, 0.0311]}, "YEM": {"po": 0.1852, "div": 0.1019, "top": 0, "seeds": [0, 0.0006, 0.1014, 0, 0.0015, 0.0111, 0.0212, 0.0494]}, "LC": {"po": 0.2573, "div": 0.0077, "top": 0, "seeds": [0, 0, 0.0077, 0, 0.0074, 0.0491, 0.107, 0.0861]}, "LH": {"po": 0.1752, "div": 0.0108, "top": 0, "seeds": [0, 0.0086, 0.0022, 0, 0.0033, 0.0262, 0.0683, 0.0665]}, "MG": {"po": 0.0257, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.0001, 0.0003, 0.0049, 0.0204]}, "BN": {"po": 0.2446, "div": 0.0001, "top": 0, "seeds": [0, 0, 0.0001, 0, 0.0126, 0.0486, 0.0886, 0.0947]}, "BJ": {"po": 0.0178, "div": 0.0021, "top": 0, "seeds": [0, 0.0004, 0.0016, 0.0001, 0.0004, 0.0017, 0.004, 0.0096]}, "MMT": {"po": 1, "div": 0.9871, "top": 0.2799, "seeds": [0.2799, 0.5153, 0.1919, 0.0012, 0.0061, 0.004, 0.0013, 0.0002]}, "XLB": {"po": 0.0002, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0.0002]}, "AR": {"po": 0.9168, "div": 0.1177, "top": 0.0095, "seeds": [0.0095, 0.1077, 0.0006, 0.1854, 0.2949, 0.1565, 0.0882, 0.074]}, "JIT": {"po": 0.9995, "div": 0.7577, "top": 0.6534, "seeds": [0.6534, 0.0561, 0.0483, 0.1681, 0.0556, 0.0067, 0.0076, 0.0037]}, "SD1": {"po": 0.9999, "div": 0.1216, "top": 0.0537, "seeds": [0.0537, 0.0678, 0.0001, 0.4572, 0.2589, 0.1137, 0.0447, 0.0037]}, "KKJ": {"po": 0.9005, "div": 0.0029, "top": 0, "seeds": [0, 0.0029, 0, 0.1621, 0.2215, 0.3065, 0.1338, 0.0737]}, "JST": {"po": 0.0054, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.0004, 0.0017, 0.0032]}, "PPR": {"po": 0.6443, "div": 0, "top": 0, "seeds": [0, 0, 0, 0.0235, 0.0984, 0.1512, 0.1789, 0.1924]}}}, {"short": "Upd 2 \u00b7 Wk12 final", "asof": "Tue Dec 1, 10:54 AM ET", "label": "Update 2 \u00b7 Week 12 final", "when": "ESPN data from Tue Dec 1, 2026, 10:54 AM ET", "note": "Week 12 final. Monday night flipped one game: Matthew's Monstrous Team came back from 91.70\u2013128.62 to beat Joseph's 135.70\u2013128.62. All other Monday leaders held. Added the Odds over time tab.", "teams": {"CG": {"po": 0.4536, "div": 0.0465, "top": 0, "seeds": [0, 0, 0.0465, 0.0052, 0.0328, 0.0663, 0.1232, 0.1796]}, "SB": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "BBB": {"po": 0.243, "div": 0.0274, "top": 0, "seeds": [0, 0.00105, 0.02635, 0.00465, 0.0246, 0.06595, 0.05045, 0.06995]}, "SHB": {"po": 0.9067, "div": 0.80505, "top": 0.00035, "seeds": [0.00035, 0.12105, 0.68365, 0.00155, 0.0109, 0.02515, 0.0332, 0.03085]}, "YEM": {"po": 0.2056, "div": 0.10955, "top": 0, "seeds": [0, 0, 0.10955, 5e-05, 0.005, 0.01575, 0.02585, 0.0494]}, "LC": {"po": 0.2883, "div": 0.0115, "top": 0, "seeds": [0, 0, 0.0115, 0, 0.00975, 0.05725, 0.1171, 0.0927]}, "LH": {"po": 0.19055, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.004, 0.03035, 0.0807, 0.0755]}, "MG": {"po": 0.02535, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.00055, 0.005, 0.0198]}, "BN": {"po": 0.2478, "div": 0, "top": 0, "seeds": [0, 0, 0, 5e-05, 0.01355, 0.05055, 0.0876, 0.09605]}, "BJ": {"po": 0.0073, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.0001, 0.00075, 0.00645]}, "MMT": {"po": 1, "div": 1, "top": 0.95805, "seeds": [0.95805, 0.02645, 0.0155, 0, 0, 0, 0, 0]}, "XLB": {"po": 0.0001, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0.0001]}, "AR": {"po": 0.90895, "div": 0.20425, "top": 0, "seeds": [0, 0.194, 0.01025, 0.19135, 0.23535, 0.1286, 0.0732, 0.0762]}, "JIT": {"po": 0.9916, "div": 0.4492, "top": 0.0191, "seeds": [0.0191, 0.3376, 0.0925, 0.21355, 0.1133, 0.091, 0.0847, 0.03985]}, "SD1": {"po": 0.9999, "div": 0.3123, "top": 0.0225, "seeds": [0.0225, 0.2856, 0.0042, 0.35675, 0.2114, 0.0781, 0.0393, 0.00205]}, "KKJ": {"po": 0.89315, "div": 0.03425, "top": 0, "seeds": [0, 0.03425, 0, 0.17205, 0.22325, 0.27455, 0.11665, 0.0724]}, "JST": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "PPR": {"po": 0.6381, "div": 0, "top": 0, "seeds": [0, 0, 0, 0.0548, 0.1161, 0.1158, 0.1623, 0.1891]}}}, {"short": "Upd 3 \u00b7 Wk13 final", "asof": "Mon Dec 7, 11:23 PM ET", "label": "Update 3 \u00b7 Week 13 final", "when": "ESPN data from Mon Dec 7, 2026, 11:23 PM ET (Monday night done; ESPN hadn't stamped the results final yet)", "note": "Week 13 final (Monday night finished; ESPN hadn't stamped it final yet). Matthew's Monstrous Team clinched the #1 seed and SH1T BISCUITS clinched The Father. Big Nix, Large Canines and Love Hurts won to climb in the race; Beer Belly Ballers and You Emeka lost and now need help plus points. New Path to the Playoffs section lists every final-week scenario.", "teams": {"CG": {"po": 0.53355, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.04285, 0.1691, 0.153, 0.1686]}, "SB": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "BBB": {"po": 0.0099, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0.0099]}, "SHB": {"po": 1, "div": 1, "top": 0, "seeds": [0, 0.0952, 0.9048, 0, 0, 0, 0, 0]}, "YEM": {"po": 0.0133, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0.0133]}, "LC": {"po": 0.50675, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.10815, 0.2386, 0.16]}, "LH": {"po": 0.37645, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0.07425, 0.17195, 0.13025]}, "MG": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "BN": {"po": 0.5507, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.00215, 0.24265, 0.19015, 0.11575]}, "BJ": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "MMT": {"po": 1, "div": 1, "top": 1, "seeds": [1, 0, 0, 0, 0, 0, 0, 0]}, "XLB": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "AR": {"po": 0.7159, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0.18435, 0.2107, 0.1307, 0.19015]}, "JIT": {"po": 1, "div": 0.68735, "top": 0, "seeds": [0, 0.59215, 0.0952, 0.31265, 0, 0, 0, 0]}, "SD1": {"po": 1, "div": 0.31265, "top": 0, "seeds": [0, 0.31265, 0, 0.48845, 0.1989, 0, 0, 0]}, "KKJ": {"po": 1, "div": 0, "top": 0, "seeds": [0, 0, 0, 0.1989, 0.57175, 0.19515, 0.03355, 0.00065]}, "JST": {"po": 0, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0, 0]}, "PPR": {"po": 0.29345, "div": 0, "top": 0, "seeds": [0, 0, 0, 0, 0, 0, 0.08205, 0.2114]}}}];
+const UPDATE_NOTES={"standings": "Week 13 is final (Monday night is over; ESPN hadn't stamped the results yet). Chubba Gibbler beat samtism boohoo 89.50\u201358.72. Large Canines beat Beer Belly Ballers 83.64\u201360.88, SH1T BISCUITS beat You Emeka Me Lemon-ade 78.22\u201373.50, Love Hurts beat Mr.Goff 92.48\u201382.32, Big Nix beat XiaoLongBao 110.72\u201362.16, Matthew's Monstrous Team beat Bi-JAWN 107.52\u201361.00, Joseph's Imposing Team beat Amon-Ra St. Brown 103.12\u201392.16, Smitty D1 Glazer crushed PPR Drizzy 152.80\u201372.20 (Justin Jefferson 40.9), and Kesayangan Koko Juju beat Justin's 103.58\u201388.10.", "changes": "Four teams are locked in: Matthew's Monstrous Team (clinched the #1 seed), Joseph's Imposing Team, Smitty D1 Glazer and SH1T BISCUITS (clinched The Father). Kesayangan Koko Juju is in unless it loses and a points tiebreaker goes wrong. That leaves about three spots for Week 14. Big Nix jumped from 25% to 55%, Large Canines from 29% to 51%, Love Hurts from 19% to 38% and Chubba Gibbler from 45% to 53%. Amon-Ra fell from 91% to 72% and PPR Drizzy from 64% to 29%. Beer Belly (24% to 1%) and You Emeka (21% to 1%) need help and points. The Holy Spirit title is Joseph's (69%) or Smitty's (31%). See Path to Playoffs for every scenario."};
+const ODDS={"sims": 20000, "points": [{"after": 0, "po": {"CG": 45.2, "SB": 44.5, "BBB": 44, "SHB": 44.6, "YEM": 44.4, "LC": 44.4, "LH": 44.3, "MG": 44.5, "BN": 43.9, "BJ": 44.6, "MMT": 44, "XLB": 44.9, "AR": 44.2, "JIT": 44.9, "SD1": 44.6, "KKJ": 44.1, "JST": 44.5, "PPR": 44.3}, "div": {"CG": 17, "SB": 16.6, "BBB": 16.2, "SHB": 17, "YEM": 16.3, "LC": 16.9, "LH": 16.9, "MG": 16.6, "BN": 16.7, "BJ": 16.7, "MMT": 16.6, "XLB": 16.6, "AR": 16.7, "JIT": 16.6, "SD1": 16.6, "KKJ": 16.6, "JST": 16.6, "PPR": 16.9}, "rec": {"CG": "0-0", "SB": "0-0", "BBB": "0-0", "SHB": "0-0", "YEM": "0-0", "LC": "0-0", "LH": "0-0", "MG": "0-0", "BN": "0-0", "BJ": "0-0", "MMT": "0-0", "XLB": "0-0", "AR": "0-0", "JIT": "0-0", "SD1": "0-0", "KKJ": "0-0", "JST": "0-0", "PPR": "0-0"}}, {"after": 1, "po": {"CG": 61.9, "SB": 49.3, "BBB": 29.8, "SHB": 56.1, "YEM": 24.8, "LC": 42.8, "LH": 68.3, "MG": 67.2, "BN": 41.3, "BJ": 12.2, "MMT": 44.6, "XLB": 38.1, "AR": 59.8, "JIT": 45.9, "SD1": 46.4, "KKJ": 71.7, "JST": 14.2, "PPR": 25.7}, "div": {"CG": 28.8, "SB": 20.4, "BBB": 7.8, "SHB": 24.6, "YEM": 6.2, "LC": 12.1, "LH": 33.2, "MG": 30.6, "BN": 13.7, "BJ": 2.6, "MMT": 10.9, "XLB": 8.9, "AR": 25.9, "JIT": 16.7, "SD1": 11.8, "KKJ": 36.7, "JST": 3.1, "PPR": 5.9}, "rec": {"CG": "1-0", "SB": "1-0", "BBB": "0-1", "SHB": "1-0", "YEM": "0-1", "LC": "0-1", "LH": "1-0", "MG": "1-0", "BN": "1-0", "BJ": "0-1", "MMT": "0-1", "XLB": "0-1", "AR": "1-0", "JIT": "1-0", "SD1": "0-1", "KKJ": "1-0", "JST": "0-1", "PPR": "0-1"}}, {"after": 2, "po": {"CG": 76.3, "SB": 68.8, "BBB": 13.9, "SHB": 67.9, "YEM": 9.4, "LC": 24.6, "LH": 78.2, "MG": 50.6, "BN": 34.7, "BJ": 34.5, "MMT": 58.5, "XLB": 15.1, "AR": 56.2, "JIT": 31.8, "SD1": 47.7, "KKJ": 86.2, "JST": 12.8, "PPR": 32.8}, "div": {"CG": 36.2, "SB": 28.5, "BBB": 2.1, "SHB": 28.2, "YEM": 1.3, "LC": 3.7, "LH": 42.2, "MG": 17.3, "BN": 10.4, "BJ": 9.3, "MMT": 18.4, "XLB": 2.3, "AR": 18.5, "JIT": 8.3, "SD1": 10.1, "KKJ": 53.7, "JST": 2.2, "PPR": 7.2}, "rec": {"CG": "2-0", "SB": "2-0", "BBB": "0-2", "SHB": "2-0", "YEM": "0-2", "LC": "0-2", "LH": "2-0", "MG": "1-1", "BN": "1-1", "BJ": "1-1", "MMT": "1-1", "XLB": "0-2", "AR": "1-1", "JIT": "1-1", "SD1": "1-1", "KKJ": "2-0", "JST": "0-2", "PPR": "1-1"}}, {"after": 3, "po": {"CG": 68.3, "SB": 48.4, "BBB": 22.1, "SHB": 87.7, "YEM": 10.6, "LC": 10.5, "LH": 77.5, "MG": 69, "BN": 18.3, "BJ": 50.4, "MMT": 83, "XLB": 8.7, "AR": 66, "JIT": 10.6, "SD1": 36.7, "KKJ": 96.4, "JST": 7.9, "PPR": 28.1}, "div": {"CG": 24.8, "SB": 14.5, "BBB": 2.9, "SHB": 54.7, "YEM": 1.8, "LC": 1.3, "LH": 32.5, "MG": 22.9, "BN": 2.9, "BJ": 11.9, "MMT": 29.3, "XLB": 0.6, "AR": 17.5, "JIT": 1.4, "SD1": 2.9, "KKJ": 74, "JST": 0.8, "PPR": 3.4}, "rec": {"CG": "2-1", "SB": "2-1", "BBB": "1-2", "SHB": "3-0", "YEM": "1-2", "LC": "0-3", "LH": "3-0", "MG": "2-1", "BN": "1-2", "BJ": "2-1", "MMT": "2-1", "XLB": "0-3", "AR": "2-1", "JIT": "1-2", "SD1": "1-2", "KKJ": "3-0", "JST": "0-3", "PPR": "1-2"}}, {"after": 4, "po": {"CG": 68.3, "SB": 25.4, "BBB": 36.4, "SHB": 75, "YEM": 3.2, "LC": 31.1, "LH": 86.3, "MG": 57.7, "BN": 40.7, "BJ": 41.9, "MMT": 69.4, "XLB": 24.7, "AR": 44.7, "JIT": 12, "SD1": 11.9, "KKJ": 90.4, "JST": 19.8, "PPR": 61}, "div": {"CG": 35.1, "SB": 7, "BBB": 10.1, "SHB": 40.6, "YEM": 0.4, "LC": 6.7, "LH": 53.8, "MG": 14.5, "BN": 9.6, "BJ": 8.2, "MMT": 11.6, "XLB": 2.4, "AR": 13.7, "JIT": 3.2, "SD1": 1.3, "KKJ": 56.3, "JST": 4.2, "PPR": 21.4}, "rec": {"CG": "3-1", "SB": "2-2", "BBB": "2-2", "SHB": "3-1", "YEM": "1-3", "LC": "1-3", "LH": "4-0", "MG": "2-2", "BN": "2-2", "BJ": "2-2", "MMT": "2-2", "XLB": "1-3", "AR": "2-2", "JIT": "2-2", "SD1": "1-3", "KKJ": "3-1", "JST": "1-3", "PPR": "2-2"}}, {"after": 5, "po": {"CG": 54.6, "SB": 12.2, "BBB": 20.7, "SHB": 88.9, "YEM": 6.1, "LC": 28.3, "LH": 72.2, "MG": 65.5, "BN": 25.2, "BJ": 27.6, "MMT": 59, "XLB": 56.6, "AR": 26, "JIT": 21.5, "SD1": 38.8, "KKJ": 91.5, "JST": 31.5, "PPR": 73.8}, "div": {"CG": 21.5, "SB": 3.3, "BBB": 3.3, "SHB": 65.9, "YEM": 1.3, "LC": 4.7, "LH": 39.8, "MG": 26.4, "BN": 6.6, "BJ": 5.4, "MMT": 9.8, "XLB": 12, "AR": 4.9, "JIT": 4.4, "SD1": 4, "KKJ": 53.4, "JST": 5.6, "PPR": 27.7}, "rec": {"CG": "3-2", "SB": "2-3", "BBB": "2-3", "SHB": "4-1", "YEM": "2-3", "LC": "1-4", "LH": "4-1", "MG": "3-2", "BN": "2-3", "BJ": "2-3", "MMT": "2-3", "XLB": "2-3", "AR": "2-3", "JIT": "3-2", "SD1": "2-3", "KKJ": "4-1", "JST": "2-3", "PPR": "3-2"}}, {"after": 6, "po": {"CG": 69.7, "SB": 5.8, "BBB": 7.4, "SHB": 82.8, "YEM": 11.9, "LC": 11, "LH": 58.8, "MG": 37.3, "BN": 33.4, "BJ": 38, "MMT": 73.1, "XLB": 42.1, "AR": 48.4, "JIT": 33.6, "SD1": 52.3, "KKJ": 88.2, "JST": 51.3, "PPR": 54.9}, "div": {"CG": 38, "SB": 2.2, "BBB": 1.5, "SHB": 54, "YEM": 2.7, "LC": 1.5, "LH": 31.3, "MG": 12.4, "BN": 12.1, "BJ": 11.3, "MMT": 24, "XLB": 8.9, "AR": 11.2, "JIT": 8.7, "SD1": 8.4, "KKJ": 45.2, "JST": 12.3, "PPR": 14.3}, "rec": {"CG": "4-2", "SB": "2-4", "BBB": "2-4", "SHB": "4-2", "YEM": "3-3", "LC": "1-5", "LH": "4-2", "MG": "3-3", "BN": "3-3", "BJ": "3-3", "MMT": "3-3", "XLB": "2-4", "AR": "3-3", "JIT": "4-2", "SD1": "3-3", "KKJ": "4-2", "JST": "3-3", "PPR": "3-3"}}, {"after": 7, "po": {"CG": 53.1, "SB": 2.4, "BBB": 12.9, "SHB": 92.6, "YEM": 4.5, "LC": 20.5, "LH": 42.4, "MG": 21.9, "BN": 19.3, "BJ": 54.6, "MMT": 87, "XLB": 52, "AR": 60.3, "JIT": 20.3, "SD1": 73.9, "KKJ": 73.9, "JST": 35.1, "PPR": 73.5}, "div": {"CG": 11.7, "SB": 0.8, "BBB": 1.7, "SHB": 81.5, "YEM": 1, "LC": 3.2, "LH": 14.7, "MG": 5.3, "BN": 3.5, "BJ": 19.6, "MMT": 42.9, "XLB": 14.1, "AR": 22.1, "JIT": 3.7, "SD1": 22.8, "KKJ": 22, "JST": 5.6, "PPR": 23.8}, "rec": {"CG": "4-3", "SB": "2-5", "BBB": "3-4", "SHB": "5-2", "YEM": "3-4", "LC": "2-5", "LH": "4-3", "MG": "3-4", "BN": "3-4", "BJ": "4-3", "MMT": "4-3", "XLB": "3-4", "AR": "4-3", "JIT": "4-3", "SD1": "4-3", "KKJ": "4-3", "JST": "3-4", "PPR": "4-3"}}, {"after": 8, "po": {"CG": 38.2, "SB": 1, "BBB": 7.7, "SHB": 87.1, "YEM": 12.6, "LC": 28.7, "LH": 59, "MG": 10.2, "BN": 5.8, "BJ": 36.9, "MMT": 91.9, "XLB": 33, "AR": 85.5, "JIT": 39.3, "SD1": 78.9, "KKJ": 84.6, "JST": 48.5, "PPR": 51.2}, "div": {"CG": 10.4, "SB": 0.6, "BBB": 1.6, "SHB": 74.2, "YEM": 4.7, "LC": 8.5, "LH": 27.5, "MG": 2.6, "BN": 0.7, "BJ": 12, "MMT": 51.9, "XLB": 5.3, "AR": 35.2, "JIT": 7.3, "SD1": 19.9, "KKJ": 25.5, "JST": 6.1, "PPR": 6}, "rec": {"CG": "4-4", "SB": "2-6", "BBB": "3-5", "SHB": "5-3", "YEM": "4-4", "LC": "3-5", "LH": "5-3", "MG": "3-5", "BN": "3-5", "BJ": "4-4", "MMT": "5-3", "XLB": "3-5", "AR": "5-3", "JIT": "5-3", "SD1": "5-3", "KKJ": "5-3", "JST": "4-4", "PPR": "4-4"}}, {"after": 9, "po": {"CG": 24.9, "SB": 0.1, "BBB": 2.1, "SHB": 97.1, "YEM": 5.9, "LC": 15, "LH": 79, "MG": 14.6, "BN": 2.5, "BJ": 18.1, "MMT": 96.2, "XLB": 16.2, "AR": 93.3, "JIT": 60, "SD1": 91.1, "KKJ": 95.1, "JST": 24.4, "PPR": 64.4}, "div": {"CG": 2.2, "SB": 0.1, "BBB": 0.2, "SHB": 92.9, "YEM": 2.2, "LC": 2.5, "LH": 38.1, "MG": 2.5, "BN": 0.1, "BJ": 3.7, "MMT": 54.7, "XLB": 0.8, "AR": 37.2, "JIT": 7.3, "SD1": 20.4, "KKJ": 29.6, "JST": 0.5, "PPR": 4.9}, "rec": {"CG": "4-5", "SB": "2-7", "BBB": "3-6", "SHB": "6-3", "YEM": "4-5", "LC": "3-6", "LH": "6-3", "MG": "4-5", "BN": "3-6", "BJ": "4-5", "MMT": "6-3", "XLB": "3-6", "AR": "6-3", "JIT": "6-3", "SD1": "6-3", "KKJ": "6-3", "JST": "4-5", "PPR": "5-4"}}, {"after": 10, "po": {"CG": 11.5, "SB": 0, "BBB": 4.7, "SHB": 98.7, "YEM": 19.2, "LC": 4.4, "LH": 60.8, "MG": 30.5, "BN": 5.2, "BJ": 5.6, "MMT": 99.7, "XLB": 5.6, "AR": 98.9, "JIT": 85.7, "SD1": 87.5, "KKJ": 87.7, "JST": 12.4, "PPR": 81.8}, "div": {"CG": 0.2, "SB": 0, "BBB": 0.1, "SHB": 94.1, "YEM": 5.6, "LC": 0, "LH": 12, "MG": 3.1, "BN": 0, "BJ": 0.4, "MMT": 84.5, "XLB": 0, "AR": 64.6, "JIT": 21.3, "SD1": 4.8, "KKJ": 4.4, "JST": 0, "PPR": 5}, "rec": {"CG": "4-6", "SB": "2-8", "BBB": "4-6", "SHB": "7-3", "YEM": "5-5", "LC": "3-7", "LH": "6-4", "MG": "5-5", "BN": "4-6", "BJ": "4-6", "MMT": "7-3", "XLB": "3-7", "AR": "7-3", "JIT": "7-3", "SD1": "6-4", "KKJ": "6-4", "JST": "4-6", "PPR": "6-4"}}, {"after": 11, "po": {"CG": 24.6, "SB": 0, "BBB": 11.8, "SHB": 97.5, "YEM": 8.3, "LC": 12.9, "LH": 35, "MG": 19.3, "BN": 13.9, "BJ": 9.4, "MMT": 100, "XLB": 0, "AR": 96.1, "JIT": 98.9, "SD1": 96.3, "KKJ": 96.4, "JST": 3.5, "PPR": 75.8}, "div": {"CG": 1, "SB": 0, "BBB": 0.6, "SHB": 94.1, "YEM": 3.9, "LC": 0.4, "LH": 1.8, "MG": 0.2, "BN": 0, "BJ": 0.4, "MMT": 97.5, "XLB": 0, "AR": 36.3, "JIT": 38.9, "SD1": 9.5, "KKJ": 12.4, "JST": 0, "PPR": 2.9}, "rec": {"CG": "5-6", "SB": "2-9", "BBB": "5-6", "SHB": "7-4", "YEM": "5-6", "LC": "4-7", "LH": "6-5", "MG": "5-6", "BN": "5-6", "BJ": "5-6", "MMT": "8-3", "XLB": "3-8", "AR": "7-4", "JIT": "8-3", "SD1": "7-4", "KKJ": "7-4", "JST": "4-7", "PPR": "6-5"}}, {"after": 12, "po": {"CG": 45.4, "SB": 0, "BBB": 24.3, "SHB": 90.7, "YEM": 20.6, "LC": 28.8, "LH": 19.1, "MG": 2.5, "BN": 24.8, "BJ": 0.7, "MMT": 100, "XLB": 0, "AR": 90.9, "JIT": 99.2, "SD1": 100, "KKJ": 89.3, "JST": 0, "PPR": 63.8}, "div": {"CG": 4.7, "SB": 0, "BBB": 2.7, "SHB": 80.5, "YEM": 11, "LC": 1.1, "LH": 0, "MG": 0, "BN": 0, "BJ": 0, "MMT": 100, "XLB": 0, "AR": 20.4, "JIT": 44.9, "SD1": 31.2, "KKJ": 3.4, "JST": 0, "PPR": 0}, "rec": {"CG": "6-6", "SB": "3-9", "BBB": "6-6", "SHB": "7-5", "YEM": "6-6", "LC": "5-7", "LH": "6-6", "MG": "5-7", "BN": "6-6", "BJ": "5-7", "MMT": "9-3", "XLB": "4-8", "AR": "7-5", "JIT": "8-4", "SD1": "8-4", "KKJ": "7-5", "JST": "4-8", "PPR": "6-6"}}, {"after": 13, "po": {"CG": 53.4, "SB": 0, "BBB": 1, "SHB": 100, "YEM": 1.3, "LC": 50.7, "LH": 37.6, "MG": 0, "BN": 55.1, "BJ": 0, "MMT": 100, "XLB": 0, "AR": 71.6, "JIT": 100, "SD1": 100, "KKJ": 100, "JST": 0, "PPR": 29.3}, "div": {"CG": 0, "SB": 0, "BBB": 0, "SHB": 100, "YEM": 0, "LC": 0, "LH": 0, "MG": 0, "BN": 0, "BJ": 0, "MMT": 100, "XLB": 0, "AR": 0, "JIT": 68.7, "SD1": 31.3, "KKJ": 0, "JST": 0, "PPR": 0}, "rec": {"CG": "7-6", "SB": "3-10", "BBB": "6-7", "SHB": "8-5", "YEM": "6-7", "LC": "6-7", "LH": "7-6", "MG": "5-8", "BN": "7-6", "BJ": "5-8", "MMT": "10-3", "XLB": "4-9", "AR": "7-6", "JIT": "9-4", "SD1": "9-4", "KKJ": "8-5", "JST": "4-9", "PPR": "6-7"}}]};
+const RECAP={"pregame": {"1": [0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5], "2": [0.454, 0.6, 0.526, 0.555, 0.563, 0.492, 0.583, 0.542, 0.55], "3": [0.527, 0.536, 0.615, 0.547, 0.518, 0.533, 0.512, 0.488, 0.453], "4": [0.637, 0.402, 0.543, 0.412, 0.475, 0.598, 0.574, 0.347, 0.405], "5": [0.433, 0.603, 0.527, 0.453, 0.544, 0.364, 0.485, 0.474, 0.632], "6": [0.521, 0.351, 0.424, 0.433, 0.433, 0.456, 0.462, 0.505, 0.347], "7": [0.468, 0.456, 0.598, 0.502, 0.607, 0.579, 0.44, 0.504, 0.639], "8": [0.457, 0.392, 0.456, 0.407, 0.693, 0.559, 0.551, 0.32, 0.359], "9": [0.444, 0.423, 0.652, 0.489, 0.59, 0.38, 0.481, 0.688, 0.514], "10": [0.593, 0.699, 0.343, 0.535, 0.53, 0.558, 0.499, 0.691, 0.478], "11": [0.45, 0.518, 0.399, 0.356, 0.472, 0.538, 0.447, 0.457, 0.65], "12": [0.472, 0.509, 0.433, 0.589, 0.527, 0.382, 0.257, 0.643, 0.475], "13": [0.597, 0.365, 0.612, 0.476, 0.45, 0.273, 0.597, 0.522, 0.532]}, "top": {"12": {"JST": [["J. Smith-Njigba", 26.8], ["B. Young", 20.16], ["A. Jones Sr.", 14]], "CG": [["J. Gibbs", 48.2], ["J. Taylor", 32.9], ["T. Shough", 13.22]], "BJ": [["B. Robinson", 26.3], ["C. Ward", 24.42], ["T. Warren", 12.3]], "BBB": [["D. Samuel Sr.", 16.9], ["J. Hill", 14.5], ["J. Williams", 14]], "SB": [["D. Swift", 29.2], ["PIT D/ST", 26], ["D. Prescott", 25.54]], "MG": [["J. Goff", 15.82], ["T. Etienne Jr.", 11.9], ["M. Nabers", 11.7]], "AR": [["C. Williams", 25.3], ["A. St. Brown", 21.6], ["K. Williams", 16.5]], "BN": [["J. Cook III", 19.5], ["T. Hockenson", 18.3], ["N. Collins", 16.2]], "SHB": [["C. Stroud", 24.54], ["C. Watson", 16.5], ["DEN D/ST", 8]], "XLB": [["O. Gordon II", 18.3], ["T. Lawrence", 16.42], ["S. LaPorta", 14.4]], "YEM": [["E. Egbuka", 20.4], ["E. Johnson", 19.6], ["M. Lemon", 16.1]], "KKJ": [["WSH D/ST", 20], ["G. Kittle", 13.5], ["A. Szmyt", 8]], "JIT": [["B. Corum", 28.5], ["R. Odunze", 26.7], ["O. Hampton", 19.9]], "MMT": [["C. Hubbard", 44], ["C. Olave", 19.9], ["C. McCaffrey", 19.1]], "SD1": [["J. Williams", 33.3], ["C. Tate", 22.1], ["J. Croskey-Merritt", 15.7]], "LH": [["R. Stevenson", 42], ["K. Fairbairn", 17], ["K. Monangai", 15.9]], "PPR": [["C. Lamb", 20.4], ["M. Mayer", 18.3], ["MIN D/ST", 17]], "LC": [["B. Irving", 29.7], ["Z. Flowers", 22], ["C. Rodriguez Jr.", 21.8]]}, "13": {"SB": [["J. Coleman", 16.3], ["J. Myers", 13], ["PIT D/ST", 8]], "CG": [["J. Gibbs", 23.5], ["L. McConkey", 17.2], ["CHI D/ST", 15]], "LC": [["B. Irving", 20.8], ["T. McBride", 13.4], ["D. Vele", 12]], "BBB": [["K. Cousins", 21.68], ["W. Reichard", 13], ["H. Fannin Jr.", 11.1]], "YEM": [["S. Barkley", 23.8], ["P. Mahomes", 13.2], ["E. Egbuka", 10.7]], "SHB": [["M. Golden", 25.6], ["C. Watson", 20.3], ["C. Stroud", 11.82]], "MG": [["J. Goff", 15.32], ["T. Etienne Jr.", 13.4], ["J. Warren", 11.7]], "LH": [["K. Concepcion", 17.4], ["D. Smith", 16], ["R. Stevenson", 15.6]], "XLB": [["T. Lawrence", 10.56], ["Q. Judkins", 10.4], ["D. Metcalf", 9.9]], "BN": [["B. Nix", 22.42], ["K. Shakir", 20], ["J. Meyers", 17.3]], "MMT": [["B. Purdy", 29.32], ["C. McCaffrey", 24.8], ["C. Hubbard", 13.2]], "BJ": [["C. Ward", 26.1], ["B. Robinson", 15.2], ["J. Jeudy", 9.2]], "JIT": [["Z. Charbonnet", 26.5], ["I. Likely", 18.7], ["J. McCarthy", 14.02]], "AR": [["J. Chase", 29.2], ["C. Williams", 21.16], ["A. St. Brown", 12.1]], "PPR": [["D. London", 22.8], ["C. Lamb", 20.9], ["J. Mason", 11.5]], "SD1": [["J. Jefferson", 40.9], ["P. Bryant", 31.5], ["C. Tate", 30.7]], "JST": [["T. McMillan", 22.4], ["B. Young", 20.2], ["A. Jones Sr.", 16.8]], "KKJ": [["J. Allen", 21.68], ["K. Walker III", 19], ["G. Kittle", 14.8]]}}, "preMNF": {"12": {"JST_CG": {"a": 74.1, "b": 119.22, "ya": 2, "yb": 1}, "BJ_BBB": {"a": 80.82, "b": 89.44, "ya": 1, "yb": 1}, "SB_MG": {"a": 141.34, "b": 72.52, "ya": 0, "yb": 0}, "AR_BN": {"a": 94.1, "b": 109.06, "ya": 0, "yb": 0}, "SHB_XLB": {"a": 69.84, "b": 87.52, "ya": 0, "yb": 0}, "YEM_KKJ": {"a": 73.96, "b": 73.54, "ya": 1, "yb": 0}, "JIT_MMT": {"a": 128.62, "b": 91.7, "ya": 0, "yb": 1}, "SD1_LH": {"a": 106.9, "b": 96.6, "ya": 2, "yb": 0}, "PPR_LC": {"a": 113.8, "b": 118.74, "ya": 0, "yb": 1}}}};</script>
 <script>{
 const L = LEAGUE, E = ENGINE.build(L), A = ANALYSIS.make(E), CS = ANALYSIS.conditionSets;
 const ids = E.ids, N = E.N, games = E.games, ME = E.idx[L.myTeam];
@@ -1378,6 +1636,7 @@ function stake(r, gi, t) {
     out.loseOut = Lo[0] === tot(Lo) && W[0] < tot(W);
     const sd = A.exactSplit(r.en, t, b, DV);
     out.divIn = sd[side][2] === tot(sd[side]) && sd[1 - side][2] < tot(sd[1 - side]);
+    const sv = ppStrictGame(t, gi); if (sv) { out.winIn = sv.po[0] === "in" && sv.po[1] !== "in"; out.loseOut = sv.po[1] === "out" && sv.po[0] !== "out"; out.divIn = sv.div[0] === "in" && sv.div[1] !== "in"; }
   }
   return out;
 }
@@ -1538,7 +1797,7 @@ function ladder(r, t) {
 }
 
 function vHome(r) {
-  const t = focus, a = r.agg[t], S = r.done ? r.sums[t] : null, st = status(r, t), sty = storyOf(r, t), seed = r.cur.seed[t];
+  const t = focus, a = r.agg[t], S = r.done ? r.sums[t] : null, st = status(r, t), sty = ppStory(r, t) || storyOf(r, t), seed = r.cur.seed[t];
   const pfR = ids.map((_, x) => x).sort((x, y) => pfOf(y) - pfOf(x)).indexOf(t) + 1;
   let h = `<section class="hero ${st[0] === "alive" ? (a.playoff < 0.1 ? "out" : "risk") : st[0]}"><div class="hero-top">${badge(t, "lg")}<div style="flex:1;min-width:220px"><h1>${nm(t)}</h1>
   <div class="hero-meta">${own_(t) ? `Manager <b>${esc(own_(t))}</b> · ` : ""}<b>${rec(r, t)}</b> · ${ord(divRank(r, t))} in ${divName(t)} · ${streakOf(t)}</div></div><div>${stTag(st)}</div></div>
@@ -1548,14 +1807,15 @@ function vHome(r) {
   // main column
   let main = "";
   const w = r.done ? thisWeek(r) : NEXTWK, gi = gameOf(t, w);
+  main += mod(`${pON(t)}'s path to the playoffs`, ppHomeCard(r, t), `<a href="#paths">Every scenario ›</a>`);
   if (gi >= 0) { const ix = importance(r).findIndex((x) => x.gi === gi); main += mod(`Week ${w}: your matchup`, previewCard(r, gi, ix), `<a href="#matchups">All matchups ›</a>`); }
-  main += mod(`Path to the playoffs`, pathCards(r, t), `<a href="#paths">Every seed ›</a>`);
+  
   const rows = rooting(r, t), mean = rows.filter((x) => !x.none);
   main += mod(`Your playoff hopes depend on…`, `<p class="note" style="margin:0 0 10px">The other games that move ${youOr(t, "your", "their")} odds most. Number = points of playoff odds gained if it goes your way.</p><ol class="rootl">${mean.slice(0, 5).map((x, i) => `<li><span class="rk">${i + 1}</span><span><b>${nm(x.want)}</b> over ${nm(x.against)} <span class="wk">${wk(x.g)}</span><br><span class="small muted">${x.why}</span></span><span class="rv">${Math.abs(x.dPO) >= 0.005 ? "+" + pp(Math.abs(x.dPO)) : ""}${Math.abs(x.dDiv) >= 0.01 ? `<br><span class="small" style="color:var(--navy)">div +${pp(Math.abs(x.dDiv))}</span>` : ""}${Math.abs(x.dPO) < 0.005 && Math.abs(x.dDiv) < 0.01 ? "seed" : ""}</span></li>`).join("") || "<li><span></span><span>No other game changes much for you.</span><span></span></li>"}</ol>`);
   // rail
   let rail = "";
   const cw = r.done ? clinchWatch(r, t) : "";
-  rail += mod(`This week`, r.done ? cw || `<p style="margin:0">Nothing can be clinched or lost by ${youOr(t, "you", nm(t))} in Week ${w}.</p>` : calc(r), `<a href="#clinch">Clinch watch ›</a>`);
+  if (!ppReal()) rail += mod(`This week`, r.done ? cw || `<p style="margin:0">Nothing can be clinched or lost by ${youOr(t, "you", nm(t))} in Week ${w}.</p>` : calc(r), `<a href="#clinch">Clinch watch ›</a>`);
   const rv = rivalsOf(r, t);
   if (rv.length) rail += mod(`Rival watch`, `<ul class="plain">${rv.map((x) => `<li><p class="lbl">${esc(x.kind)}</p>${tmCell(x.t, `${rec(r, x.t)} · ${pct(r.agg[x.t].playoff)} playoff odds`)}<p class="small" style="margin:6px 0 0">${x.why} ${x.meet}</p></li>`).join("")}</ul>`);
   rail += mod(`Where ${youOr(t, "you", "they")} could finish`, ladder(r, t));
@@ -1621,7 +1881,7 @@ function vRace(r) {
   return h;
 }
 
-function scenNav(v) { return `<div class="subnav"><a href="#clinch" aria-current="${v === "clinch" ? "page" : "false"}">Clinch watch</a><a href="#paths" aria-current="${v === "paths" ? "page" : "false"}">Seed paths: ${nm(focus)}</a></div>`; }
+function scenNav(v) { return `<div class="subnav"><a href="#paths" aria-current="${v === "paths" ? "page" : "false"}">${pON(focus)}'s path</a><a href="#clinch" aria-current="${v === "clinch" ? "page" : "false"}">Every owner</a></div>`; }
 function vClinch2(r) {
   const w = r.done ? thisWeek(r) : NEXTWK;
   let h = ph(`Week ${w}`, "Clinch watch", "Every team that can lock something up, or get knocked out, this week, and exactly what has to happen.") + scenNav("clinch");
@@ -1782,19 +2042,287 @@ function ticker() {
   return `<div class="tk-h">Week ${k}<br>Final</div>` + L.final[k].map(([A, sa, B, sb]) => { const a = idx(A), b = idx(B); const line = (t, s, w) => `<div class="${w ? "w" : "l"} ${t === focus ? "me" : ""}"><span>${esc(T(t).abbr)}</span><span>${f1(s)}</span></div>`; return `<div class="tk">${line(a, sa, sa > sb)}${line(b, sb, sb > sa)}</div>`; }).join("");
 }
 
+
+// =====================================================================
+// PATH TO THE PLAYOFFS: owner names, NFL-style scenarios. Exact: every
+// win/loss combination of the remaining games is checked, and points
+// tiebreakers are only ever stated as conditions, never assumed.
+// =====================================================================
+let PPT = "po", PPICK = {}, PPX = null, PPCHK = {};
+const pON = (t) => esc(L.teams[ids[t]].owner || L.teams[ids[t]].name);
+const ppWeeks = (gs) => [...new Set(gs.map((g) => g.week))].sort((a, b) => a - b);
+const PPTG = { po: { type: "po" }, div: { type: "div" }, top: { type: "top" } };
+const ppTarget = (k) => PPTG[k] || { type: "seed", s: +k.slice(1) };
+function ppCtx() {
+  const wl = ppWeeks(games);
+  if (!wl.length) return { over: true };
+  let key = "real", L2 = L, w = wl[0];
+  if (wl.length > 2) return { early: true, weeks: wl };
+  if (wl.length === 2) {
+    const wg = games.filter((g) => g.week === w);
+    if (!wg.every((g) => PPICK[g.id])) return { need: w, wg };
+    key = wg.map((g) => PPICK[g.id]).join("");
+    L2 = JSON.parse(JSON.stringify(L));
+    L2.final[w] = wg.map((g) => { const a = ids[g.a], b = ids[g.b]; return PPICK[g.id] === "A" ? [a, 0.01, b, 0] : [a, 0, b, 0.01]; });
+    delete L2.schedule[w]; w = wl[1];
+  }
+  if (!PPX || PPX.key !== key) {
+    const E2 = key === "real" ? E : ENGINE.build(L2);
+    PPX = { key, hypo: key !== "real", week: w, L2, E2, P: PATHS.build(E2, L2), prog: 0, done: false, memo: {} };
+    ppRun(PPX);
+  }
+  return PPX;
+}
+function ppRun(x) {
+  const step = () => {
+    if (PPX !== x) return;
+    x.prog = x.P.boundsStep(35);
+    const bar = document.getElementById("ppProg"); if (bar) bar.style.width = Math.round(x.prog * 100) + "%";
+    if (x.prog >= 1) { x.done = true; if (["paths", "home", "clinch"].includes(view())) render(); } else setTimeout(step, 0);
+  };
+  setTimeout(step, 0);
+}
+const ppMemo = (x, k, f) => (k in x.memo ? x.memo[k] : (x.memo[k] = f()));
+const ppSum = (x, t) => ppMemo(x, "sum" + t, () => x.P.summary(t));
+const ppScen = (x, t, tk) => ppMemo(x, "sc" + t + tk, () => x.P.scenarios(t, ppTarget(tk)));
+
+// ---- wording ----
+function ppLit(x, t, b, v) {
+  const g = x.E2.games[b], w = v ? g.b : g.a, l = v ? g.a : g.b;
+  if (l === t) return `<b>${pON(t)}</b> loses to ${pON(w)}`;
+  return `<b>${pON(w)}</b> beats ${pON(l)}`;
+}
+function ppLits(x, t, c, skip, rel) {
+  const out = []; for (let b = 0; b < x.P.k; b++) if ((c.mask >> b) & 1 && !((skip >> b) & 1)) out.push(b);
+  out.sort((a, b) => (rel ? rel[b] - rel[a] : 0) || a - b);
+  return out.map((b) => ({ b, v: (c.val >> b) & 1 }));
+}
+const ppGoal = { po: ["Clinches a playoff spot", "Eliminated"], div: ["Wins the division", "Can't win the division"], top: ["Clinches the #1 seed", "Can't get the #1 seed"] };
+const ppWords = (tk) => ppGoal[tk] || [`Finishes #${tk.slice(1)}`, `Can't finish #${tk.slice(1)}`];
+function ppGap(x, t, j) { const d = x.E2.base.pf[t] - x.E2.base.pf[j]; return `<span class="pp-gap ${d >= 0 ? "up" : "dn"}">${d >= 0 ? "+" : "−"}${Math.abs(d).toFixed(1)}</span>`; }
+function ppScenList(x, t, cubes, fm, kind) {
+  if (!cubes.length) return "";
+  const rel = ppMemo(x, "rel" + t + PPT, () => relOf(x, t));
+  // hoist conditions shared by every scenario
+  let cm = (1 << x.P.k) - 1, cv = cubes[0].val; cubes.forEach((c) => { cm &= c.mask; cm &= ~(c.val ^ cv); });
+  cm &= ~fm; cv &= cm;
+  const common = cubes.length > 1 ? ppLits(x, t, { mask: cm, val: cv }, 0, rel) : [];
+  const skip = fm | (cubes.length > 1 ? cm : 0);
+  const one = (c, i) => `<div class="pp-scen"><div class="pp-n">Scenario ${i + 1}</div><ul class="pp-and">${ppLits(x, t, c, skip, rel).map((l) => `<li>${ppLit(x, t, l.b, l.v)}</li>`).join("")}</ul></div>`;
+  const show = cubes.length > 5 ? 4 : cubes.length;
+  let h = `<div class="pp-list ${kind}">`;
+  if (common.length) h += `<p class="pp-lead">${common.length > 1 ? "All of these" : "This"}${cubes.length > 1 ? ", plus one scenario below" : ""}:</p><ul class="pp-and pp-common">${common.map((l) => `<li>${ppLit(x, t, l.b, l.v)}</li>`).join("")}</ul>`;
+  h += cubes.slice(0, show).map(one).join(`<div class="pp-or">or</div>`);
+  if (cubes.length > show) h += `<details class="pp-more"><summary>Show ${cubes.length - show} more scenario${cubes.length - show > 1 ? "s" : ""}</summary><div class="pp-or">or</div>${cubes.slice(show).map((c, i) => one(c, i + show)).join(`<div class="pp-or">or</div>`)}</details>`;
+  return h + `</div>`;
+}
+function relOf(x, t) { // how often each game changes the result: used to order conditions, most important first
+  const s = x.P.status(t, ppTarget(PPT)), k = x.P.k, r = new Float64Array(k);
+  for (let m = 0; m < x.P.M; m++) for (let b = 0; b < k; b++) { const m2 = m ^ (1 << b); if (m2 > m && s[m] !== s[m2]) r[b]++; }
+  return r;
+}
+// one sentence per own result
+function ppVerdict(g) {
+  if (g.g === g.n) return ["in", "In"];
+  if (g.x === g.n) return ["out", "Out"];
+  if (g.x === 0) return ["pts", "In unless points go wrong"];
+  if (g.g === 0) return ["help", "Needs help + points"];
+  return ["help", "Needs help"];
+}
+function ppBottom(x, t, tk) {
+  const sc = ppScen(x, t, tk);
+  const PO = tk === "po";
+  if (sc.every((g) => g.g === g.n)) return { cls: "in", head: PO ? "Clinched a playoff spot." : { div: "Clinched the division.", top: "Clinched the #1 seed." }[tk] || `Locked into the #${tk.slice(1)} seed.` };
+  if (sc.every((g) => g.x === g.n)) return { cls: "out", head: PO ? "Eliminated." : ppWords(tk)[1] + "." };
+  if (sc.length !== 2) return { cls: "help", head: "Needs help." };
+  const W = PO ? { in: "Win and in.", out: "Out even with a win.", pts: "Win and in, unless a points tiebreaker goes wrong.", help: "Win and needs help." }
+               : { in: "Win and it's locked.", out: "Not possible with a win.", pts: "Win and it's locked, unless a points tiebreaker goes wrong.", help: "Win and needs help." };
+  const Lo = PO ? { in: "In even with a loss.", out: "Lose and out.", pts: "Lose and still in, unless a points tiebreaker goes wrong.", help: "Lose and needs help." }
+                : { in: "Locked even with a loss.", out: "Lose and it's gone.", pts: "Lose and still locked, unless a points tiebreaker goes wrong.", help: "Lose and needs help." };
+  const vw = ppVerdict(sc[0])[0], vl = ppVerdict(sc[1])[0];
+  return { cls: vw === "in" ? "in" : vw === "out" ? "out" : "help", head: W[vw] + " " + Lo[vl] };
+}
+function ppChips(x, t) {
+  const S = ppSum(x, t), sc = ppScen(x, t, "po"), win = sc[0];
+  const c = (cls, s) => `<span class="st ${cls}">${s}</span>`;
+  const out = [];
+  if (S.po.g === S.po.n) out.push(c("good", "Clinched playoffs")); else if (S.po.x === S.po.n) out.push(c("out", "Eliminated")); else out.push(c(win.g === win.n ? "in" : "risk", win.g === win.n ? "Controls own destiny" : "Needs help"));
+  if (S.div.g === S.div.n) out.push(c("good", "Clinched division")); else if (S.div.x !== S.div.n) out.push(c("alive", "Division: alive"));
+  if (S.top.g === S.top.n) out.push(c("good", "Clinched #1 seed")); else if (S.top.x !== S.top.n) out.push(c("alive", "#1 seed: possible"));
+  if (S.best <= 8) out.push(c("alive", `Seed range #${S.best}–${S.worst > 8 ? "out" : "#" + S.worst}`));
+  return out.join("");
+}
+function ppHead(x, t, own) { // "If James beats Matthew"
+  return own.map(({ b, win }) => { const g = x.E2.games[b], o = g.a === t ? g.b : g.a; return win ? `${pON(t)} beats ${pON(o)}` : `${pON(t)} loses to ${pON(o)}`; }).join(" and ");
+}
+function ppRivals(x, t, g) {
+  if (!g.p) return "";
+  const rv = g.rivals.slice(0, 6);
+  return `<div class="pp-pts"><p class="pp-lead">${g.g || g.x ? "Any other combination" : "Every combination"} comes down to points.</p><p class="small" style="margin:2px 0 6px">${pON(t)} would be tied on record with some of: ${rv.map((r) => `<span class="pp-rv">${pON(r.j)} ${ppGap(x, t, r.j)}</span>`).join(" ")}${g.rivals.length > 6 ? ` and ${g.rivals.length - 6} more` : ""}</p><p class="note" style="margin:0">Number = ${pON(t)}'s season points minus theirs, entering Week ${x.week}. More total points wins a tie (head-to-head first, only if every tied team played each other).</p></div>`;
+}
+function ppClauseTxt(x, t, c) {
+  const nm2 = (j) => `${pON(j)} ${ppGap(x, t, j)}`;
+  if (!c.complex) return c.q === c.R.length ? `${pON(t)} finishes ahead of ${c.R.map(nm2).join(" and ")} in season points` : `${pON(t)} finishes ahead of at least ${c.q} of ${c.R.map(nm2).join(", ")} in season points`;
+  if (c.need && c.need.length) return `${c.need.length > 1 ? "Not all of" : "Not"} ${c.need.map(nm2).join(c.need.length > 2 ? ", " : " and ")} ${c.need.length > 1 ? "pass" : "passes"} ${pON(t)} in season points`;
+  return `${pON(t)} wins a points tiebreaker with ${c.R.map(nm2).join(", ")}`;
+}
+function ppPtsGroups(x, t, g, fm) {
+  const words = ppWords(PPT);
+  let h = `<div class="pp-pts"><p class="pp-k pts">${g.g ? "Otherwise, points decide." : "Points decide."} ${words[0]} if:</p>`;
+  const items = [];
+  g.ptsGroups.forEach((pg) => pg.cubes.forEach((c) => items.push({ c, pg })));
+  h += items.map(({ c, pg }, i) => { const lits = ppLits(x, t, c, fm, null); return `<div class="pp-scen"><div class="pp-n">Scenario ${(g.inCubes.length || 0) + i + 1}</div><ul class="pp-and">${lits.map((l) => `<li>${ppLit(x, t, l.b, l.v)}</li>`).join("")}<li class="pp-pl">${ppClauseTxt(x, t, pg.clause)}</li></ul></div>`; }).join(`<div class="pp-or">or</div>`);
+  if (g.ptsGroups.some((pg) => pg.clause.complex)) h += `<p class="small" style="margin:8px 0 0">If they do all pass ${pON(t)}, it goes to the full tiebreak order and can still go either way.</p>`;
+  h += `<p class="note" style="margin:8px 0 0">Green/red number = ${pON(t)}'s season points minus theirs entering Week ${x.week}. To pass ${pON(t)}, a team has to outscore ${pON(t)} by more than that this week. Head-to-head breaks a tie first, but only if every tied team played each other.</p></div>`;
+  return h;
+}
+function ppBranch(x, t, tk, g) {
+  const v = ppVerdict(g), words = ppWords(tk);
+  let fm = 0; g.own.forEach(({ b }) => (fm |= 1 << b));
+  let body = "";
+  if (v[0] === "in") body = `<p class="pp-final in">✓ ${words[0]}. No help needed.</p>`;
+  else if (v[0] === "out") body = `<p class="pp-final out">✕ ${words[1]}.</p>`;
+  else {
+    if (g.inCubes.length) body += `<p class="pp-k in">${words[0]} if:</p>` + ppScenList(x, t, g.inCubes, fm, "in");
+    else body += `<p class="pp-k in">Can't clinch outright. Best case is a points tiebreaker.</p>`;
+    if (g.outCubes.length) body += `<p class="pp-k out">${words[1]} if:</p>` + ppScenList(x, t, g.outCubes, fm, "out");
+    body += g.ptsGroups ? ppPtsGroups(x, t, g, fm) : ppRivals(x, t, g);
+  }
+  return `<section class="pp-br ${v[0]}"><div class="pp-bh"><h3>If ${ppHead(x, t, g.own)}</h3><span class="pp-v ${v[0]}">${v[1]}</span></div><div class="pp-bb">${body}</div></section>`;
+}
+function ppRoot(x, t, tk) { // exact: which result of each other game is better for t
+  const s = x.P.status(t, ppTarget(tk)), own = x.P.ownBits(t), k = x.P.k, out = [];
+  for (let b = 0; b < k; b++) {
+    if (own.includes(b)) continue;
+    let sc = [0, 0]; for (let m = 0; m < x.P.M; m++) sc[(m >> b) & 1] += s[m];
+    if (sc[0] !== sc[1]) out.push({ b, v: sc[1] > sc[0] ? 1 : 0, d: Math.abs(sc[0] - sc[1]) });
+  }
+  return out.sort((a, b2) => b2.d - a.d);
+}
+function ppChecker(x, t) {
+  const gs = x.E2.games;
+  let fm = 0, fv = 0; gs.forEach((g, b) => { const c = PPCHK[g.id]; if (c) { fm |= 1 << b; if (c === "B") fv |= 1 << b; } });
+  const s = x.P.status(t, ppTarget(PPT)); let gN = 0, pN = 0, xN = 0, any = -1;
+  for (let m = 0; m < x.P.M; m++) if ((m & fm) === fv) { any = m; if (s[m] === 2) gN++; else if (s[m] === 1) pN++; else xN++; }
+  const n = gN + pN + xN, words = ppWords(PPT);
+  let res;
+  if (gN === n) res = `<p class="pp-final in">✓ ${words[0]}.</p>`;
+  else if (xN === n) res = `<p class="pp-final out">✕ ${words[1]}.</p>`;
+  else if (n === 1) {
+    const cl = x.P.clause(t, ppTarget(PPT), any);
+    const names = cl.R.map((j) => `${pON(j)} ${ppGap(x, t, j)}`);
+    res = `<p class="pp-final pts">Decided by points.</p><p class="small" style="margin:4px 0 0">${cl.complex ? `It comes down to the points order among ${pON(t)} and ${names.join(", ")}. Head-to-head can decide the last spot.` : cl.q === cl.R.length ? `${pON(t)} is in with more season points than ${names.join(" and ")}.` : `${pON(t)} is in with more season points than at least ${cl.q} of: ${names.join(", ")}.`}</p>`;
+  } else res = `<p class="small" style="margin:0">Pick more winners. Of the ${n} ways the rest can go, ${pON(t)} is in for sure in ${gN}, out in ${xN}, and decided by points in ${pN}.</p>`;
+  return `<div class="pp-chk">${gs.map((g) => { const c = PPCHK[g.id]; return `<div class="pp-cg" data-g="${g.id}"><div class="seg"><button data-v="A" aria-pressed="${c === "A"}">${pON(g.a)}</button><button data-v="B" aria-pressed="${c === "B"}">${pON(g.b)}</button></div></div>`; }).join("")}</div>
+  <div class="pp-res">${res}</div><button class="btn ghost" id="ppClr" style="margin-top:10px">Clear picks</button>`;
+}
+function ppTeamChips(x, t) {
+  const order = x.E2.currentTable({ choices: x.E2.defaultChoices(), custom: {}, divRule: "division" }).order;
+  return `<div class="pp-teams" role="tablist" aria-label="Pick an owner">${order.map((j) => { const S = x.done ? ppSum(x, j) : null; const dead = S && S.po.x === S.po.n; return `<button class="pp-tc ${j === t ? "on" : ""} ${dead ? "dead" : ""}" data-pt="${j}">${pON(j)}</button>`; }).join("")}</div>`;
+}
+function ppNeed(c) {
+  return `<p style="margin:0 0 10px">Week ${c.need} isn't final yet. Pick a winner in each game to preview the final-week scenarios. Exact scenarios are listed once one week is left.</p><div class="pp-chk">${c.wg.map((g) => { const p = PPICK[g.id]; return `<div class="pp-cg" data-pick="${g.id}"><div class="seg"><button data-v="A" aria-pressed="${p === "A"}">${pON(g.a)}</button><button data-v="B" aria-pressed="${p === "B"}">${pON(g.b)}</button></div></div>`; }).join("")}</div><button class="btn ghost" id="ppFav" style="margin-top:10px">Pick the projected favorites</button>`;
+}
+function vPath(r) {
+  const t = focus, c = ppCtx();
+  let h = ph(c.week ? `Week ${c.week} · final regular-season week` : "Scenarios", `${pON(t)}'s path to the playoffs`, "Every condition in a scenario has to happen. Any one scenario is enough.") + scenNav("paths");
+  if (c.over) return h + mod("Season complete", "<p>The regular season is over.</p>");
+  if (c.early) return h + mod("Too early", `<p>Scenarios are listed once two weeks or fewer are left. Weeks remaining: ${c.weeks.join(", ")}.</p>`);
+  if (c.need) return h + mod(`Set Week ${c.need} results`, ppNeed(c));
+  if (!c.done) return h + mod("Checking every combination", `<p class="muted" style="margin:0">Working through all ${c.P.M.toLocaleString()} ways the final week can go, and every way the points could finish…</p><div class="progress"><i id="ppProg" style="width:${Math.round(c.prog * 100)}%"></i></div>`);
+  const x = c, S = ppSum(x, t);
+  if (x.hypo) h += `<div class="alert" style="border-left-color:var(--amber)"><span><b>PREVIEW.</b> Using the Week ${ppWeeks(games)[0]} winners you picked, not real results. Points gaps are as of before that week.</span><button class="btn ghost" id="ppRepick">Change picks</button></div>`;
+  h += ppTeamChips(x, t);
+  // target tabs: only outcomes still in play
+  const tks = [["po", "Playoff spot"]];
+  if (S.div.x !== S.div.n) tks.push(["div", "Division title"]);
+  if (S.top.x !== S.top.n) tks.push(["top", "#1 seed"]);
+  for (let s = 1; s <= 8; s++) if (S.possible[s] && S.best !== S.worst) tks.push(["s" + s, "#" + s]);
+  if (!tks.some((k) => k[0] === PPT)) PPT = "po";
+  const bl = ppBottom(x, t, PPT);
+  h += `<section class="pp-hero ${bl.cls}"><div class="pp-kick">The bottom line${PPT === "po" ? "" : " · " + tks.find((k) => k[0] === PPT)[1]}</div><h2>${bl.head}</h2><div class="pp-chips">${ppChips(x, t)}</div>`;
+  const rt = ppRoot(x, t, PPT);
+  if (rt.length && !ppScen(x, t, PPT).every((g) => g.g === g.n || g.x === g.n)) h += `<div class="pp-root"><span class="pp-k2">Root for</span>${rt.slice(0, 5).map((q) => `<span class="pp-rf">${ppLit(x, t, q.b, q.v)}</span>`).join("")}</div>`;
+  h += `</section>`;
+  h += `<div class="subnav pp-tg" style="margin-top:16px">${tks.map(([k, lab]) => `<a href="#paths" data-tg="${k}" aria-current="${k === PPT ? "page" : "false"}">${lab}</a>`).join("")}</div>`;
+  const sc = ppScen(x, t, PPT);
+  h += `<div class="pp-brs">${sc.map((g) => ppBranch(x, t, PPT, g)).join("")}</div>`;
+  h += `<div class="cols" style="margin-top:18px"><div class="stackv">${mod("Check any combination", `<p class="note" style="margin:0 0 10px">Pick winners to see exactly where ${pON(t)} stands.</p>` + ppChecker(x, t))}</div><aside class="stackv">${mod("How to read this", `<ul class="plain small"><li><b>Scenario</b>: every line has to happen.</li><li><b>Or</b>: any one scenario is enough.</li><li><b>Clinches / Eliminated</b>: guaranteed, however the points finish.</li><li><b>Comes down to points</b>: tied on record, so season points decide (head-to-head first, only if every tied team played each other). Matchup ties are broken by bench points, so every game has a winner.</li><li>Seeds #1–#3 go to the division winners. All 8 playoff teams play in Week 15; there are no byes.</li><li>Projected odds elsewhere on the site are simulations, not guarantees.</li></ul>`)}</aside></div>`;
+  return h;
+}
+function ppHomeCard(r, t) {
+  const c = ppCtx();
+  if (c.over || c.early) return pathCards(r, t);
+  if (c.need) return `<p style="margin:0">Week ${c.need} isn't final yet. <a href="#paths">Pick this week's winners</a> to preview ${pON(t)}'s final-week scenarios.</p>`;
+  if (!c.done) return `<p class="muted" style="margin:0">Checking every combination…</p><div class="progress"><i id="ppProg" style="width:${Math.round(c.prog * 100)}%"></i></div>`;
+  const bl = ppBottom(c, t, "po"), sc = ppScen(c, t, "po"), rt = ppRoot(c, t, "po");
+  let h = "";
+  if (rt.length && !sc.every((g) => g.g === g.n || g.x === g.n)) h += `<div class="pp-root" style="margin:0 0 14px;padding-top:0;border-top:0"><span class="pp-k2">Root for</span>${rt.slice(0, 5).map((q) => `<span class="pp-rf">${ppLit(c, t, q.b, q.v)}</span>`).join("")}</div>`;
+  h += `<div class="pp-brs">${sc.map((g) => ppBranch(c, t, "po", g)).join("")}</div>`;
+  if (c.hypo) h += `<p class="note">Preview using your Week ${ppWeeks(games)[0]} picks.</p>`;
+  return h;
+}
+const ppAlso = (g) => ({ in: "clinches", out: "out", pts: "clinches unless points go wrong", help: "needs help" })[ppVerdict(g)[0]];
+function vEvery(r) { // league-wide one-glance board
+  const c = ppCtx();
+  let h = ph(c.week ? `Week ${c.week}` : "Scenarios", "What every owner needs", "One line per team: what happens with a win and with a loss.") + scenNav("clinch");
+  if (c.over || c.early) return vClinch2(r);
+  if (c.need) return h + mod(`Set Week ${c.need} results`, ppNeed(c));
+  if (!c.done) return h + mod("Checking every combination", `<div class="progress"><i id="ppProg" style="width:${Math.round(c.prog * 100)}%"></i></div>`);
+  const order = c.E2.currentTable({ choices: c.E2.defaultChoices(), custom: {}, divRule: "division" }).order;
+  const row = (t, i) => {
+    const S = ppSum(c, t), sc = ppScen(c, t, "po"), cell = (g) => { const v = ppVerdict(g); return `<span class="pp-v ${v[0]}">${v[1]}</span>`; };
+    const st = S.po.g === S.po.n ? `<span class="st good">${S.div.g === S.div.n ? "Division champ" : "Clinched"}</span>` : S.po.x === S.po.n ? `<span class="st out">Eliminated</span>` : "";
+    const opp = (() => { const g = sc[0] && sc[0].own[0]; if (!g) return ""; const gg = c.E2.games[g.b]; return pON(gg.a === t ? gg.b : gg.a); })();
+    let extra = "";
+    if (S.div.g !== S.div.n && S.div.x !== S.div.n) { const d = ppScen(c, t, "div"); extra += `<div class="small" style="margin-top:4px">Division: win → ${ppAlso(d[0])} · loss → ${ppAlso(d[d.length - 1])}</div>`; }
+    if (S.top.g !== S.top.n && S.top.x !== S.top.n) { const d = ppScen(c, t, "top"); extra += `<div class="small" style="margin-top:2px">#1 seed: win → ${ppAlso(d[0])} · loss → ${ppAlso(d[d.length - 1])}</div>`; }
+    return `<tr class="${t === focus ? "me" : ""} ${S.po.x === S.po.n ? "dead" : ""}"><td class="rk">${i + 1}</td><td><a href="#paths" data-pt="${t}"><b>${pON(t)}</b></a><br><span class="small muted">${c.E2.base.w[t]}-${c.E2.base.l[t]}${opp ? " · vs " + opp : ""}</span></td><td>${st || cell(sc[0])}</td><td>${st ? "" : cell(sc[sc.length - 1])}</td><td class="hm">${extra || '<span class="muted small">—</span>'}</td></tr>`;
+  };
+  h += `<section class="mod"><div class="tw"><table class="pp-board"><thead><tr><th class="c">Seed</th><th>Owner</th><th>With a win</th><th>With a loss</th><th class="hm">Also at stake</th></tr></thead><tbody>${order.map(row).join("")}</tbody></table></div><p class="note" style="padding:0 16px 12px">Tap an owner for their full scenarios. "In unless points go wrong" = only a points tiebreaker could keep them out.</p></section>`;
+  return h;
+}
+function bindPath() {
+  const el = $("#view");
+  el.querySelectorAll("[data-pt]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); PPCHK = {}; setTeam(+b.dataset.pt); if (view() !== "paths") location.hash = "#paths"; }));
+  el.querySelectorAll("[data-tg]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); PPT = a.dataset.tg; render(); }));
+  el.querySelectorAll("[data-g] .seg button").forEach((b) => b.addEventListener("click", () => { const id = b.closest("[data-g]").dataset.g; PPCHK[id] = PPCHK[id] === b.dataset.v ? undefined : b.dataset.v; render(); }));
+  el.querySelectorAll("[data-pick] .seg button").forEach((b) => b.addEventListener("click", () => { const id = b.closest("[data-pick]").dataset.pick; PPICK[id] = b.dataset.v; render(); }));
+  const clr = $("#ppClr"); if (clr) clr.onclick = () => { PPCHK = {}; render(); };
+  const rp = $("#ppRepick"); if (rp) rp.onclick = () => { PPICK = {}; PPX = null; PPCHK = {}; render(); };
+  const fav = $("#ppFav"); if (fav) fav.onclick = () => { const w = ppWeeks(games)[0]; games.forEach((g, gi) => { if (g.week === w) PPICK[g.id] = R.cond[gi].pA >= 0.5 ? "A" : "B"; }); render(); };
+}
+
+// exact final-week verdicts for other parts of the site (only with real results, once computed)
+function ppReal() { const c = ppCtx(); return !!(c && c.done && !c.hypo && c.P); }
+function ppStrictGame(t, gi) {
+  if (!ppReal()) return null; const c = PPX;
+  const g = games[gi]; if (!g || g.week !== c.week) return null;
+  const v = (tk) => { const sc = ppScen(c, t, tk); return [ppVerdict(sc[0])[0], ppVerdict(sc[sc.length - 1])[0]]; };
+  return { po: v("po"), div: v("div") };
+}
+function ppStory(r, t) {
+  if (!ppReal()) return null;
+  const c = PPX, bl = ppBottom(c, t, "po"), S = ppSum(c, t), a = r.agg[t];
+  const kick = S.po.g === S.po.n ? (S.div.g === S.div.n ? "Division champs" : "Clinched") : S.po.x === S.po.n ? "Eliminated" : bl.cls === "in" ? "Win and in" : "Final week";
+  const dek = S.po.g === S.po.n || S.po.x === S.po.n ? `Decided, whatever happens in Week ${c.week}.` : `${pct(a.playoff)} playoff odds in 20,000 simulated finishes. Every scenario is below.`;
+  return { kick, cls: bl.cls === "in" ? "green" : bl.cls === "out" ? "red" : "amber", head: bl.head, dek };
+}
+
 // ---------- routing & render ----------
 const VIEWS = ["home", "standings", "race", "clinch", "paths", "matchups", "odds", "power", "schedule", "what-if", "office"];
 const ALIAS = { "my-road": "home", picture: "race", rules: "office", update: "office", history: "odds" };
-const TABOF = { paths: "clinch" };
+const TABOF = { clinch: "paths" };
 function view() { let h = location.hash.slice(1); h = ALIAS[h] || h; return VIEWS.includes(h) ? h : "home"; }
 function render() {
   const r = R; if (!r) return;
   banner2();
   const v = view(), el = $("#view"), y = window.scrollY;
   document.querySelectorAll("#tabs a").forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + (TABOF[v] || v) ? "page" : "false"));
-  el.innerHTML = { home: vHome, standings: vStandings, race: vRace, clinch: vClinch2, paths: vPaths2, matchups: vMatchups2, odds: vOdds2, power: vPower, schedule: vSchedule, "what-if": vWhatIf2, office: vOffice }[v](r);
+  el.innerHTML = { home: vHome, standings: vStandings, race: vRace, clinch: vEvery, paths: vPath, matchups: vMatchups2, odds: vOdds2, power: vPower, schedule: vSchedule, "what-if": vWhatIf2, office: vOffice }[v](r);
   if (v === "what-if") { bindWhatIf(); progress(r); }
   if (v === "odds") bindOdds();
+  if (v === "paths" || v === "clinch" || v === "home") bindPath();
   el.querySelectorAll("[data-st]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); STMODE = a.dataset.st; render(); }));
   el.querySelectorAll("[data-wk]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); MUWK = +a.dataset.wk; render(); }));
   el.querySelectorAll("a[data-team]").forEach((a) => a.addEventListener("click", () => setTeam(+a.dataset.team)));
