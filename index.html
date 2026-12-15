@@ -430,6 +430,11 @@ table.aw td.aw-w a,table.aw td.aw-w b{white-space:nowrap}
 .pb-v{font:700 14px var(--disp);font-variant-numeric:tabular-nums;color:var(--ink2)}
 .pb-champ{background:var(--navy);color:#fff;border-radius:2px;padding:16px;text-align:center;display:flex;flex-direction:column;gap:4px}
 .pb-champ b{font:900 20px/1.1 var(--disp);font-stretch:85%}.pb-champ small{color:#c9d3e4}
+.pb-tag{display:inline-block;font:800 11px var(--disp);letter-spacing:.04em;text-transform:uppercase;padding:2px 6px;border-radius:2px;margin-right:8px;vertical-align:1px}
+.pb-tag.upset{background:var(--amber-bg);color:var(--amber)}.pb-tag.coin{background:var(--red-bg);color:var(--red)}
+.pb-stars{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.pb-stars .tp{padding:4px 0}
+.pb-fin li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line2)}
+.bm div.me{background:var(--blue-bg)}
 .pb-cmp{width:100%;border-collapse:collapse;font-size:14px}.pb-cmp th,.pb-cmp td{padding:5px 6px;border-bottom:1px solid var(--line2);text-align:left}.pb-cmp .n{text-align:right}
 @media(max-width:860px){.pb{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.pb{grid-template-columns:1fr}}
@@ -1902,7 +1907,7 @@ function vHome(r) {
   // rail
   let rail = "";
   const cw = r.done ? clinchWatch(r, t) : "";
-  if (OVER) { const s0 = r.cur.seed[t], op = r1Opp(r, t); rail += mod(`Playoffs`, s0 <= 8 ? `<p style="margin:0">Round 1, Week ${L.regularSeasonWeeks + 1}: <b>#${s0} ${nm(t)}</b> vs <b>#${9 - s0} ${nm(op)}</b>.</p>` : `<p style="margin:0">${youOr(t, "You", nm(t))} finished #${s0}. The playoffs start in Week ${L.regularSeasonWeeks + 1} without ${youOr(t, "you", "them")}.</p>`, `<a href="#bracket">Bracket ›</a>`); }
+  if (OVER) { const s0 = r.cur.seed[t], op = r1Opp(r, t); rail += mod(`Playoffs`, s0 <= 8 ? `<p style="margin:0">Round 1, Week ${L.regularSeasonWeeks + 1}: <b>#${s0} ${nm(t)}</b> vs <b>#${9 - s0} ${nm(op)}</b>.</p>` : `<p style="margin:0">${youOr(t, "You", nm(t))} finished #${s0}. The playoffs start in Week ${L.regularSeasonWeeks + 1} without ${youOr(t, "you", "them")}.${(() => { const g = (CONSOLATION[L.regularSeasonWeeks + 1] || []).find((x) => x.includes(ids[t])); if (!g) return ""; const op = E.idx[g[0] === ids[t] ? g[1] : g[0]]; return ` Consolation ladder, Week ${L.regularSeasonWeeks + 1}: vs #${r.cur.seed[op]} ${nm(op)} (${pct(poWinP(t, op))} to win).`; })()}</p>`, `<a href="#bracket">Bracket ›</a>`); }
   else if (!ppReal()) rail += mod(`This week`, r.done ? cw || `<p style="margin:0">Nothing can be clinched or lost by ${youOr(t, "you", nm(t))} in Week ${w}.</p>` : calc(r), `<a href="#clinch">Clinch watch ›</a>`);
   const rv = rivalsOf(r, t);
   if (rv.length) rail += mod(`Rival watch`, `<ul class="plain">${rv.map((x) => `<li><p class="lbl">${esc(x.kind)}</p>${tmCell(x.t, `${rec(r, x.t)} · ${pct(r.agg[x.t].playoff)} playoff odds`)}<p class="small" style="margin:6px 0 0">${x.why} ${x.meet}</p></li>`).join("")}</ul>`);
@@ -2821,6 +2826,8 @@ function bindTeams() {
 // ---------- playoff bracket (Weeks 15–17, 8 teams, no reseeding) ----------
 // Enter playoff results here as each week goes final: week -> [[teamA, scoreA, teamB, scoreB], ...]
 const PLAYOFF_RESULTS = {};
+// Consolation ladder for seeds 9–18 (ESPN pairs them each week). Week -> [[teamA, teamB], ...]; scores go in PLAYOFF_RESULTS.
+const CONSOLATION = { 15: [["BN", "BBB"], ["CG", "YEM"], ["LC", "MG"], ["BJ", "JST"], ["XLB", "SB"]] };
 const PO_WEEKS = [L.regularSeasonWeeks + 1, L.regularSeasonWeeks + 2, L.regularSeasonWeeks + 3];
 const PO_ROUNDS = ["Round 1", "Semifinals", "Championship"];
 function poPhi(z) { const t = 1 / (1 + 0.3275911 * Math.abs(z / Math.SQRT2)); const y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-z * z / 2); return z >= 0 ? 0.5 * (1 + y) : 0.5 * (1 - y); }
@@ -2864,10 +2871,39 @@ function poPreview(r, m) {
   const avg = (t) => pfOf(t) / results(t).length;
   const row = (lbl, a, b) => `<tr><th>${lbl}</th><td class="n">${a}</td><td class="n">${b}</td></tr>`;
   return `<section class="mod"><div class="mh"><h2>#${r.cur.seed[i]} vs #${r.cur.seed[j]} · Week ${m.wk}</h2></div><div class="mb">
-  <p style="margin:0 0 10px"><b>${nm(fav)}</b> ${pf >= 0.6 ? "is favored" : "is a slight favorite"} (${pct(pf)} by the scoring model).</p>
+  <p style="margin:0 0 10px">${poTag(r, i, j, p)}<b>${nm(fav)}</b> ${pf >= 0.6 ? "is favored" : "is a slight favorite"} (${pct(pf)} by the scoring model).</p>
   <table class="pb-cmp"><thead><tr><th></th><th class="n">${esc(T(i).abbr)}</th><th class="n">${esc(T(j).abbr)}</th></tr></thead><tbody>
   ${row("Record", rec(r, i), rec(r, j))}${row("Points per week", f1(avg(i)), f1(avg(j)))}${row("Last 3 weeks", f1(last3(i)), f1(last3(j)))}${row("Win chance", pct(p), pct(1 - p))}
-  </tbody></table><p class="note" style="margin:8px 0 0">Season meeting: ${h2hText(i, j)}${h2hText(i, j) === "First meeting" ? "" : ` (${nm(i)}'s view)`}.</p></div></section>`;
+  </tbody></table>
+  <div class="pb-stars">${[i, j].map((t) => `<div><p class="lbl">${esc(T(t).abbr)} players to watch</p>${poStars(t, 3).map(([pid, v]) => pCell(pid, `${r1(v)} a week, last 3`)).join("")}</div>`).join("")}</div>
+  <p class="note" style="margin:8px 0 0">Season meeting: ${h2hText(i, j)}${h2hText(i, j) === "First meeting" ? "" : ` (${nm(i)}'s view)`}.</p></div></section>`;
+}
+// Players to watch: each team's top scorers over the last three weeks on its current roster
+function poStars(t, n) {
+  const c = ids[t], wk = TD.last, ros = (TD.wk[c] && TD.wk[c][wk]) || [];
+  const avg = (pid) => { const w = TD.pw[pid] || {}; let s = 0, k = 0; for (let x = wk - 2; x <= wk; x++) if (w[x] != null) { s += w[x]; k++; } return k ? s / k : 0; };
+  return ros.filter((e) => e[1] !== 21).map((e) => [e[0], avg(e[0])]).sort((a, b) => b[1] - a[1]).slice(0, n || 3);
+}
+// i = first team, j = second, p = chance i wins
+function poTag(r, i, j, p) {
+  const fav = p >= 0.5 ? i : j, dog = fav === i ? j : i, u = Math.min(p, 1 - p);
+  if (r.cur.seed[fav] > r.cur.seed[dog]) return `<span class="pb-tag upset">Upset alert</span><span class="small">The #${r.cur.seed[fav]} seed is favored. </span>`;
+  return u >= 0.45 ? `<span class="pb-tag coin">Coin flip</span>` : u >= 0.35 ? `<span class="pb-tag upset">Upset watch</span>` : "";
+}
+// most likely championship pairings
+function poFinals(br) {
+  const out = []; const [A, B] = [br.sf[0].dist, br.sf[1].dist];
+  for (const [i, pi] of A) for (const [j, pj] of B) out.push([i, j, pi * pj]);
+  return out.sort((x, y) => y[2] - x[2]);
+}
+// each team's most likely opponent in every round
+function poRoad(r, br, t) {
+  const opp = (m, side) => { const d = side ? m.a.dist : m.b.dist; let best = null; for (const [k, p] of d) if (!best || p > best[1]) best = [k, p]; const tot = [...d.values()].reduce((x, y) => x + y, 0); return best ? [best[0], best[1] / (tot || 1)] : null; };
+  const r1 = br.r1.find((m) => m.a.dist.has(t) || m.b.dist.has(t)), sfi = br.r1.indexOf(r1) < 2 ? 0 : 1, sf = br.sf[sfi];
+  const rows = [[PO_WEEKS[0], [...(r1.a.dist.has(t) ? r1.b : r1.a).dist.keys()][0], 1]];
+  const o2 = opp(sf, br.r1.indexOf(r1) % 2 === 1); if (o2) rows.push([PO_WEEKS[1], o2[0], o2[1]]);
+  const o3 = opp(br.fin, sfi === 1); if (o3) rows.push([PO_WEEKS[2], o3[0], o3[1]]);
+  return rows;
 }
 function vBracket(r) {
   if (!OVER) return ph("Weeks 15–17", "Playoff bracket", "The bracket fills in once the regular season ends.") + vRace(r);
@@ -2883,6 +2919,13 @@ function vBracket(r) {
   const live = br.r1.filter((m) => !m.res);
   let main = live.length ? live.map((m) => poPreview(r, m)).join("") : "";
   main += mod("Title odds", `<div class="tw"><table><thead><tr><th>Team</th><th class="n">Seed</th><th class="n">Semis</th><th class="n">Final</th><th class="n">Title</th></tr></thead><tbody>${o.slice(0, 8).slice().sort((x, y) => br.odds[y].title - br.odds[x].title).map((t) => `<tr class="${t === focus ? "me" : ""}"><td>${tmCell(t, rec(r, t))}</td><td class="n">#${r.cur.seed[t]}</td><td class="pctc">${pct(br.odds[t].semi, br.odds[t].semi > 0.9999, br.odds[t].semi < 1e-9)}</td><td class="pctc">${pct(br.odds[t].final, br.odds[t].final > 0.9999, br.odds[t].final < 1e-9)}</td><td class="pctc"><b>${pct(br.odds[t].title, br.odds[t].title > 0.9999, br.odds[t].title < 1e-9)}</b></td></tr>`).join("")}</tbody></table></div><p class="note" style="padding:0 16px 12px">Exact chances through the bracket, using each team's season scoring (weighted toward the league average early on).</p>`, "", "flushmod");
+  const fins = poFinals(br).slice(0, 3);
+  main += mod("Most likely title games", `<ol class="plain pb-fin">${fins.map(([i, j, p]) => `<li><span>${nm(i)} <span class="muted">vs</span> ${nm(j)}</span><b>${pct(p)}</b></li>`).join("")}</ol><p class="note">Chance each pairing meets in Week ${PO_WEEKS[2]}.</p>`);
+  const low = o.slice(0, 8).filter((t) => r.cur.seed[t] >= 5).sort((x, y) => br.odds[y].title - br.odds[x].title)[0];
+  main += mod("Cinderella watch", `<p style="margin:0">Best long shot: <b>${nm(low)}</b>, the #${r.cur.seed[low]} seed, wins it all ${pct(br.odds[low].title)} of the time. That takes three straight wins, starting against ${nm(o[8 - r.cur.seed[low]])}.</p>`);
+  if (o.slice(0, 8).includes(focus)) main += mod(`${pON(focus)}'s road to the title`, `<table class="pb-cmp"><tbody>${poRoad(r, br, focus).map(([w, op, p], k) => `<tr><th>${PO_ROUNDS[k]} · Wk ${w}</th><td>${nm(op)}${k ? ` <small class="muted">(${pct(p)} likely)</small>` : ""}</td><td class="n">${pct(poWinP(focus, op))} to win</td></tr>`).join("")}</tbody></table><p class="note" style="margin:8px 0 0">Most likely opponent each round and ${youOr(focus, "your", "their")} chance to beat them.</p>`);
+  const cw = CONSOLATION[PO_WEEKS[0]] || [];
+  if (cw.length) main += mod("Consolation ladder", `<p class="note" style="margin:0 0 8px">Seeds 9–18 keep playing for final places (9th–18th). Week ${PO_WEEKS[0]}:</p><div class="brk">${cw.map(([a, b]) => { const i = E.idx[a], j = E.idx[b], res = poResult(PO_WEEKS[0], i, j), p = poWinP(i, j); return `<div class="bm"><div class="${i === focus ? "me" : ""}"><b>${r.cur.seed[i]}</b>${nm(i)}<span class="pb-v" style="margin-left:auto">${res ? f1(res.si) : pct(p)}</span></div><div class="${j === focus ? "me" : ""}"><b>${r.cur.seed[j]}</b>${nm(j)}<span class="pb-v" style="margin-left:auto">${res ? f1(res.sj) : pct(1 - p)}</span></div></div>`; }).join("")}</div>`);
   let rail = mod("How the seeds were set", `<ul class="plain">${o.slice(0, 8).map((t, k) => `<li>${tmCell(t, k < 3 ? `Won ${divName(t)}` : `Wild card · ${rec(r, t)} · ${f1(pfOf(t))} PF`)}</li>`).join("")}</ul><p class="note">Wild cards: best record, then head-to-head, then points for.</p>`);
   rail += mod("Missed the playoffs", `<ul class="plain">${o.slice(8).map((t) => `<li>${tmCell(t, `${rec(r, t)} · finished #${r.cur.seed[t]}`)}</li>`).join("")}</ul>`);
   return h + `<div class="cols" style="margin-top:18px"><div class="stackv">${main}</div><aside class="stackv">${rail}</aside></div>`;
